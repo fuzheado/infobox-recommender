@@ -26,7 +26,7 @@ Three peer sources, each becoming a *tier group* ranked by size, tightest first
 | **Same-type pointers** | P39 position held, P179 part of the series, P361 part of, P155/P156 preceded/succeeded — queried **per value** (clean sets, cache well), capped at 60, appended after category peers. |
 | **Categories** | Ranked by member count via `categoryinfo` — the smallest non-trivial category is the sharpest genre pointer. Intersection + maintenance categories excluded, hidden categories excluded via `clshow=!hidden`. |
 | **WikiProject banners** *(informational)* | Not a peer source — evidence about the project that standardizes the subject's infobox. |
-| **Structural filters** *(not a source — a filter)* | `SHORTDESC_EXCLUDE` drops set-index/"list of" pages — bare *by convention* — so they don't drag coverage down or create fake bare clusters. |
+| **Structural filters** *(not a source — a filter)* | `SHORTDESC_EXCLUDE` and `LIST_TITLE_EXCLUDE` drop set-index/"list of" pages — bare *by convention* — so they don't drag coverage down or create fake bare clusters. |
 
 ### Stage B — the census (`lib/census.js`)
 
@@ -41,6 +41,17 @@ Three peer sources, each becoming a *tier group* ranked by size, tightest first
   ladder and wrapper merge.
 - Each peer's **PRIMARY infobox** is selected (see below) — only primaries
   count in the distribution, so supporting boxes never win.
+- **Existing-box check (before the census)**: `prop=templates` also reports
+  templates used *by* a page's templates ({{External media}} is a {{Infobox}}
+  wrapper), so the article's own infobox is confirmed against the page's
+  wikitext — direct template calls only, plus infoboxes those direct calls
+  transclude ({{Infobox oxygen}} → {{Infobox element}}). Transitive phantoms
+  are dropped (`lib/census.js` `templateNamesInWikitext`).
+- **Genre-aware peer filter**: peers are labelled human/non-human by Wikidata
+  P31 (Q5) — per-QID cache, one WDQS wave per census — and dropped when that
+  disagrees with the article's own person-ness; unknown P31 disables the
+  filter rather than guessing. List/index peers are also dropped by title
+  (`LIST_TITLE_EXCLUDE`).
 - **Sub-cluster split**: same-class (P31) peers vs category-only peers, so
   "event vs concept" genre differences are visible.
 - **Bare-peer clusters**: categories shared among bare peers reveal a
@@ -384,8 +395,10 @@ is worth more in latency than that 6% suggests.
 ## Known limitations
 
 - **Noisy categories** need stronger sub-clustering; the P31-class split plus
-  bare-peer shared-category clusters are the first cut — category-only peers
-  can still be the wrong genre (people-in-category vs institution article).
+  bare-peer shared-category clusters are the first cut. The person/list peer
+  filters remove the clearest genre mismatches, but category-only peers can
+  still be a wrong kind (awards/buildings/series in an institution's topic
+  category) — a general entity-type compatibility filter is future work.
 - **Huge P31 classes** (Q5 human, "noble title") are skipped — those articles
   fall back to the category signal alone.
 - **Template specificity ladder** not implemented: the engine picks the mode

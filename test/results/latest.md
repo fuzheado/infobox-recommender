@@ -1,12 +1,12 @@
-# Eval results — 2026-10-05 (88 cases)
+# Eval results — 2026-12-15 (88 cases)
 
-Summary: **50 pass / 6 fail / 31 abstain** — accuracy on decisive verdicts: **89%** (50/56)
+Summary: **50 pass / 8 fail / 29 abstain** — accuracy on decisive verdicts: **86%** (50/58)
 
-Two axes — **whether**: 32 pass / 2 fail / 30 abstain (94% on decisive, 23 validate + 1 unlabelled excluded) · **template**: 51 exact + 8 same-family of 61 (84% exact, 97% related)
+Two axes — **whether**: 34 pass / 2 fail / 28 abstain (94% on decisive, 23 validate + 1 unlabelled excluded) · **template**: 51 exact + 8 same-family of 61 (84% exact, 97% related)
 
 | outcome | title | expected | verdict | confidence |
 |---|---|---|---|---|
-| — abstain | Brooke Hodge | Infobox person | weak-signal | medium |
+| ❌ FAIL | Brooke Hodge | Infobox person | recommend:Infobox artist(medium) | medium |
 | ✅ PASS | Brad Gilmore | Infobox person | recommend:Infobox person(medium) | medium |
 | — abstain | Campo San Barnaba | Infobox urban feature | weak-signal | medium |
 | — abstain | Campo della Salute | Infobox urban feature | weak-signal | medium |
@@ -26,7 +26,7 @@ Two axes — **whether**: 32 pass / 2 fail / 30 abstain (94% on decisive, 23 val
 | ✅ PASS | In the Making (TV series) | Infobox television | recommend:Infobox television(medium) | medium |
 | — abstain | Izabella Pawelczynska | Infobox person | weak-signal | medium |
 | — abstain | Jeremiah Clarke | Infobox person | weak-signal | medium |
-| ✅ PASS | Jesús González Ortega | Infobox officeholder | recommend:Infobox officeholder(medium) | medium |
+| ✅ PASS | Jesús González Ortega | Infobox officeholder | recommend:Infobox officeholder(high) | high |
 | — abstain | John Darrenkamp | Infobox person | weak-signal | medium |
 | — abstain | José Ignacio Ustarán | Infobox person | weak-signal | medium |
 | ✅ PASS | Levi David Addai | Infobox person | recommend:Infobox person(high) | high |
@@ -35,7 +35,7 @@ Two axes — **whether**: 32 pass / 2 fail / 30 abstain (94% on decisive, 23 val
 | — abstain | Lungotevere Gianicolense | Infobox street | weak-signal | medium |
 | — abstain | Maani Petgar | Infobox person | weak-signal | medium |
 | ✅ PASS | Melbourne, Mount Alexander and Murray River Railway Company | Infobox company | recommend:Infobox company(medium) | medium |
-| ❌ FAIL | Mercy Faith Lakisa | Infobox officeholder | recommend:Infobox person(medium) | medium |
+| ❌ FAIL | Mercy Faith Lakisa | Infobox officeholder | recommend:Infobox person(high) | high |
 | ✅ PASS | Miko Kongstad | Infobox person | recommend:Infobox person(medium) | medium |
 | ✅ PASS | NGC 5475 | Infobox galaxy | recommend:Infobox galaxy(medium) | medium |
 | ❌ FAIL | Noronha | Infobox family | none-warranted | medium |
@@ -58,7 +58,7 @@ Two axes — **whether**: 32 pass / 2 fail / 30 abstain (94% on decisive, 23 val
 | ✅ PASS | Small Business Liability Relief and Brownfields Revitalization Act | Infobox U.S. legislation | recommend:Infobox U.S. legislation(medium) | medium |
 | ✅ PASS | Solly's Grille | Infobox restaurant | recommend:Infobox restaurant(high) | high |
 | ✅ PASS | Strait Is the Gate | Infobox book | recommend:Infobox book(high) | high |
-| — abstain | Strengholt Holding | Infobox company | weak-signal | medium |
+| ❌ FAIL | Strengholt Holding | Infobox company | recommend:Infobox publisher(medium) | medium |
 | ✅ PASS | Sushirrito | Infobox restaurant | recommend:Infobox restaurant(medium) | medium |
 | — abstain | Svend Foyn | Infobox person | weak-signal | medium |
 | ✅ PASS | Trans-Ocean News Service | Infobox company | recommend:Infobox company(medium) | medium |

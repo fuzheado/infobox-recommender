@@ -11,7 +11,7 @@
 
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { primaryInfobox, isSupportingInfobox } from '../lib/census.js';
+import { primaryInfobox, isSupportingInfobox, fetchPersonFlags } from '../lib/census.js';
 
 test('subsidiary box never wins when the subject box is present', () => {
   // The reported regression: {{Infobox university}} + {{Infobox university
@@ -85,4 +85,24 @@ test('specificity (longest name) still wins between real subject boxes', () => {
 test('empty input returns null; legacy-only pages fall back to longest', () => {
   assert.equal(primaryInfobox([]), null);
   assert.equal(primaryInfobox(['Infobox', 'Infobox3cols']), 'Infobox3cols');
+});
+
+test('fetchPersonFlags: cached per QID, one WDQS query per batch, Q5 = human', async () => {
+  const writes = {};
+  const queries = [];
+  const api = {
+    readKeyed: (ns, key) => (ns === 'person' && key === 'Q2' ? { human: false } : null),
+    writeKeyed: (ns, key, val) => {
+      writes[`${ns}:${key}`] = val;
+    },
+    sparql: async (q) => {
+      queries.push(q);
+      return [{ item: 'http://www.wikidata.org/entity/Q5' }];
+    },
+  };
+  const flags = await fetchPersonFlags(api, ['Q999', 'Q5', 'Q2', 'Q5']);
+  assert.deepEqual(flags, { Q2: false, Q5: true, Q999: false });
+  assert.equal(queries.length, 1);
+  assert.match(queries[0], /VALUES \?item \{ wd:Q5 wd:Q999 \}/); // sorted, deduped; Q2 was cached
+  assert.deepEqual(writes, { 'person:Q5': { human: true }, 'person:Q999': { human: false } });
 });

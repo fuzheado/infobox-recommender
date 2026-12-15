@@ -1,6 +1,6 @@
 {
   "meta": {
-    "date": "2026-10-05",
+    "date": "2026-12-15",
     "fixtures": {
       "source": "Category:Wikipedia articles with an infobox request",
       "fetched": "2026-08-28",
@@ -24,23 +24,23 @@
       "tagCleared": 85
     },
     "cacheFingerprint": {
-      "files": 23931,
-      "sha1": "f836418020056917"
+      "files": 24445,
+      "sha1": "e4156ce5ccae4725"
     }
   },
   "summary": {
     "pass": 50,
-    "fail": 6,
-    "abstain": 31,
+    "fail": 8,
+    "abstain": 29,
     "excluded": 1,
-    "decisive": 56,
-    "accuracy": 89
+    "decisive": 58,
+    "accuracy": 86
   },
   "axes": {
     "whether": {
-      "pass": 32,
+      "pass": 34,
       "fail": 2,
-      "abstain": 30,
+      "abstain": 28,
       "validate": 23,
       "unlabelled": 1,
       "accuracy": 94
@@ -60,17 +60,17 @@
         "expected": "Infobox person",
         "labelSource": "editor-choice (stale tag)"
       },
-      "verdict": "weak-signal",
+      "verdict": "recommend",
       "template": "Infobox artist",
       "confidence": "medium",
-      "outcome": "abstain",
+      "outcome": "fail",
       "axes": {
-        "whether": "abstain",
+        "whether": "pass",
         "template": "family"
       },
       "evidence": {
-        "total": 150,
-        "coverage": 0.5133333333333333,
+        "total": 70,
+        "coverage": 0.7571428571428571,
         "dominant": {
           "template": "Infobox person",
           "count": 22
@@ -78,8 +78,8 @@
         "peerPool": 150,
         "censusPeers": 150,
         "stoppedEarly": false,
-        "withInfobox": 77,
-        "dominanceShare": 0.2857142857142857,
+        "withInfobox": 53,
+        "dominanceShare": 0.41509433962264153,
         "templateAdvice": {
           "status": "split",
           "template": "Infobox artist",
@@ -102,30 +102,29 @@
           ],
           "basis": "tightest-tier",
           "tier": 1,
-          "poolShare": 0.2857142857142857,
+          "poolShare": 0.41509433962264153,
           "poolTemplate": "Infobox person"
         },
         "distribution": {
           "Infobox person": 22,
           "Infobox artist": 19,
           "Infobox academic": 5,
-          "Infobox museum": 5,
-          "Infobox organization": 4,
           "Infobox officeholder": 3,
-          "Infobox recurring event": 3,
-          "Infobox university": 2
+          "Infobox scientist": 2,
+          "Infobox architect": 1,
+          "Infobox art historian": 1
         },
         "subCluster": {
           "byClass": null,
           "byCategoryOnly": {
-            "n": 150,
-            "boxed": 77,
-            "coverage": 0.5133333333333333,
+            "n": 70,
+            "boxed": 53,
+            "coverage": 0.7571428571428571,
             "dominant": {
               "template": "Infobox person",
               "count": 22
             },
-            "dominantShare": 0.2857142857142857
+            "dominantShare": 0.41509433962264153
           }
         },
         "bareCluster": [],
@@ -134,7 +133,7 @@
           "Giuseppe Panza",
           "Max Palevsky",
           "Paul Schimmel (curator)",
-          "Active design"
+          "Irving Blum"
         ]
       }
     },
@@ -153,27 +152,27 @@
         "template": "exact"
       },
       "evidence": {
-        "total": 148,
-        "coverage": 0.831081081081081,
+        "total": 147,
+        "coverage": 0.8299319727891157,
         "dominant": {
           "template": "Infobox person",
-          "count": 65
+          "count": 64
         },
         "peerPool": 148,
         "censusPeers": 148,
         "stoppedEarly": false,
-        "withInfobox": 123,
-        "dominanceShare": 0.5284552845528455,
+        "withInfobox": 122,
+        "dominanceShare": 0.5245901639344263,
         "templateAdvice": {
           "status": "dominant",
           "template": "Infobox person",
-          "share": 0.5284552845528455,
-          "count": 65,
-          "boxed": 123,
+          "share": 0.5245901639344263,
+          "count": 64,
+          "boxed": 122,
           "candidates": [
             {
               "template": "Infobox person",
-              "count": 65
+              "count": 64
             },
             {
               "template": "Infobox officeholder",
@@ -189,7 +188,7 @@
           "base": null
         },
         "distribution": {
-          "Infobox person": 65,
+          "Infobox person": 64,
           "Infobox officeholder": 41,
           "Infobox scientist": 4,
           "Infobox military person": 3,
@@ -201,14 +200,14 @@
         "subCluster": {
           "byClass": null,
           "byCategoryOnly": {
-            "n": 148,
-            "boxed": 123,
-            "coverage": 0.831081081081081,
+            "n": 147,
+            "boxed": 122,
+            "coverage": 0.8299319727891157,
             "dominant": {
               "template": "Infobox person",
-              "count": 65
+              "count": 64
             },
-            "dominantShare": 0.5284552845528455
+            "dominantShare": 0.5245901639344263
           }
         },
         "bareCluster": [],
@@ -632,8 +631,8 @@
         "template": "exact"
       },
       "evidence": {
-        "total": 20,
-        "coverage": 0.65,
+        "total": 19,
+        "coverage": 0.6842105263157895,
         "dominant": {
           "template": "Infobox laboratory",
           "count": 4
@@ -679,9 +678,9 @@
         "subCluster": {
           "byClass": null,
           "byCategoryOnly": {
-            "n": 20,
+            "n": 19,
             "boxed": 13,
-            "coverage": 0.65,
+            "coverage": 0.6842105263157895,
             "dominant": {
               "template": "Infobox laboratory",
               "count": 4
@@ -695,7 +694,7 @@
           "Education in Thrissur District",
           "Agricultural Research Station, Anakkayam",
           "Cashew business in Kollam",
-          "List of cashew companies based in Kollam"
+          "Agronomic Research Station, Chalakudy"
         ]
       }
     },
@@ -939,27 +938,27 @@
         "template": "family"
       },
       "evidence": {
-        "total": 67,
-        "coverage": 0.5223880597014925,
+        "total": 61,
+        "coverage": 0.5409836065573771,
         "dominant": {
           "template": "Infobox military person",
-          "count": 17
+          "count": 15
         },
         "peerPool": 67,
         "censusPeers": 67,
         "stoppedEarly": false,
-        "withInfobox": 35,
-        "dominanceShare": 0.4857142857142857,
+        "withInfobox": 33,
+        "dominanceShare": 0.45454545454545453,
         "templateAdvice": {
           "status": "split",
           "template": "Infobox military person",
-          "share": 0.8,
-          "count": 12,
-          "boxed": 15,
+          "share": 0.7857142857142857,
+          "count": 11,
+          "boxed": 14,
           "candidates": [
             {
               "template": "Infobox military person",
-              "count": 17
+              "count": 15
             },
             {
               "template": "Infobox officeholder",
@@ -972,11 +971,11 @@
           ],
           "basis": "tightest-tier",
           "tier": 1,
-          "poolShare": 0.4857142857142857,
+          "poolShare": 0.45454545454545453,
           "poolTemplate": "Infobox military person"
         },
         "distribution": {
-          "Infobox military person": 17,
+          "Infobox military person": 15,
           "Infobox officeholder": 9,
           "Infobox person": 4,
           "Infobox royalty": 3,
@@ -986,14 +985,14 @@
         "subCluster": {
           "byClass": null,
           "byCategoryOnly": {
-            "n": 67,
-            "boxed": 35,
-            "coverage": 0.5223880597014925,
+            "n": 61,
+            "boxed": 33,
+            "coverage": 0.5409836065573771,
             "dominant": {
               "template": "Infobox military person",
-              "count": 17
+              "count": 15
             },
-            "dominantShare": 0.4857142857142857
+            "dominantShare": 0.45454545454545453
           }
         },
         "bareCluster": [],
@@ -1101,8 +1100,8 @@
         "template": "family"
       },
       "evidence": {
-        "total": 150,
-        "coverage": 0.46,
+        "total": 148,
+        "coverage": 0.4594594594594595,
         "dominant": {
           "template": "Infobox musical artist",
           "count": 32
@@ -1110,8 +1109,8 @@
         "peerPool": 150,
         "censusPeers": 150,
         "stoppedEarly": false,
-        "withInfobox": 69,
-        "dominanceShare": 0.463768115942029,
+        "withInfobox": 68,
+        "dominanceShare": 0.47058823529411764,
         "templateAdvice": {
           "status": "split",
           "template": "Infobox person",
@@ -1134,7 +1133,7 @@
           ],
           "basis": "tightest-tier",
           "tier": 2,
-          "poolShare": 0.463768115942029,
+          "poolShare": 0.47058823529411764,
           "poolTemplate": "Infobox musical artist"
         },
         "distribution": {
@@ -1144,20 +1143,19 @@
           "Infobox academic": 1,
           "Infobox NRHP": 1,
           "Infobox classical composer": 1,
-          "Infobox officeholder": 1,
-          "Infobox record label": 1
+          "Infobox officeholder": 1
         },
         "subCluster": {
           "byClass": null,
           "byCategoryOnly": {
-            "n": 150,
-            "boxed": 69,
-            "coverage": 0.46,
+            "n": 148,
+            "boxed": 68,
+            "coverage": 0.4594594594594595,
             "dominant": {
               "template": "Infobox musical artist",
               "count": 32
             },
-            "dominantShare": 0.463768115942029
+            "dominantShare": 0.47058823529411764
           }
         },
         "bareCluster": [],
@@ -1353,8 +1351,8 @@
         "template": "family"
       },
       "evidence": {
-        "total": 99,
-        "coverage": 0.9595959595959596,
+        "total": 98,
+        "coverage": 0.9693877551020408,
         "dominant": {
           "template": "Infobox musical artist",
           "count": 37
@@ -1400,9 +1398,9 @@
         "subCluster": {
           "byClass": null,
           "byCategoryOnly": {
-            "n": 99,
+            "n": 98,
             "boxed": 95,
-            "coverage": 0.9595959595959596,
+            "coverage": 0.9693877551020408,
             "dominant": {
               "template": "Infobox musical artist",
               "count": 37
@@ -1414,8 +1412,7 @@
         "bare": [
           "Ahmad Abdulatif",
           "Ben Abbey",
-          "\"Tempress\" Chasity Moore",
-          "2boys.tv"
+          "\"Tempress\" Chasity Moore"
         ]
       }
     },
@@ -1513,8 +1510,8 @@
         "template": "exact"
       },
       "evidence": {
-        "total": 98,
-        "coverage": 0.6836734693877551,
+        "total": 96,
+        "coverage": 0.6979166666666666,
         "dominant": {
           "template": "Infobox person",
           "count": 35
@@ -1561,9 +1558,9 @@
         "subCluster": {
           "byClass": null,
           "byCategoryOnly": {
-            "n": 98,
+            "n": 96,
             "boxed": 67,
-            "coverage": 0.6836734693877551,
+            "coverage": 0.6979166666666666,
             "dominant": {
               "template": "Infobox person",
               "count": 35
@@ -1574,10 +1571,10 @@
         "bareCluster": [],
         "bare": [
           "Albert Glotzer",
-          "Andrew J. Graham (stenographer)",
           "Emma Messing",
           "Emory P. Close",
-          "Heinrich Ferdinand Mannstein"
+          "Heinrich Ferdinand Mannstein",
+          "John Austin (inventor)"
         ]
       }
     },
@@ -1673,15 +1670,15 @@
       },
       "verdict": "recommend",
       "template": "Infobox officeholder",
-      "confidence": "medium",
+      "confidence": "high",
       "outcome": "pass",
       "axes": {
         "whether": "pass",
         "template": "exact"
       },
       "evidence": {
-        "total": 148,
-        "coverage": 0.831081081081081,
+        "total": 135,
+        "coverage": 0.8666666666666667,
         "dominant": {
           "template": "Infobox officeholder",
           "count": 81
@@ -1689,14 +1686,14 @@
         "peerPool": 150,
         "censusPeers": 150,
         "stoppedEarly": false,
-        "withInfobox": 123,
-        "dominanceShare": 0.6585365853658537,
+        "withInfobox": 117,
+        "dominanceShare": 0.6923076923076923,
         "templateAdvice": {
           "status": "dominant",
           "template": "Infobox officeholder",
-          "share": 0.6585365853658537,
+          "share": 0.6923076923076923,
           "count": 81,
-          "boxed": 123,
+          "boxed": 117,
           "candidates": [
             {
               "template": "Infobox officeholder",
@@ -1721,21 +1718,21 @@
           "Infobox military person": 5,
           "Infobox cabinet members": 3,
           "Infobox saint": 3,
-          "Infobox official post": 2,
           "Infobox Christian leader": 2,
-          "Infobox artist": 2
+          "Infobox artist": 2,
+          "Infobox basketball biography": 1
         },
         "subCluster": {
           "byClass": null,
           "byCategoryOnly": {
-            "n": 148,
-            "boxed": 123,
-            "coverage": 0.831081081081081,
+            "n": 135,
+            "boxed": 117,
+            "coverage": 0.8666666666666667,
             "dominant": {
               "template": "Infobox officeholder",
               "count": 81
             },
-            "dominantShare": 0.6585365853658537
+            "dominantShare": 0.6923076923076923
           }
         },
         "bareCluster": [],
@@ -1763,8 +1760,8 @@
         "template": "exact"
       },
       "evidence": {
-        "total": 150,
-        "coverage": 0.5133333333333333,
+        "total": 144,
+        "coverage": 0.5,
         "dominant": {
           "template": "Infobox person",
           "count": 44
@@ -1772,14 +1769,14 @@
         "peerPool": 150,
         "censusPeers": 150,
         "stoppedEarly": false,
-        "withInfobox": 77,
-        "dominanceShare": 0.5714285714285714,
+        "withInfobox": 72,
+        "dominanceShare": 0.6111111111111112,
         "templateAdvice": {
           "status": "dominant",
           "template": "Infobox person",
-          "share": 0.5714285714285714,
+          "share": 0.6111111111111112,
           "count": 44,
-          "boxed": 77,
+          "boxed": 72,
           "candidates": [
             {
               "template": "Infobox person",
@@ -1787,7 +1784,7 @@
             },
             {
               "template": "Infobox musical artist",
-              "count": 30
+              "count": 25
             },
             {
               "template": "Infobox academic",
@@ -1800,7 +1797,7 @@
         },
         "distribution": {
           "Infobox person": 44,
-          "Infobox musical artist": 30,
+          "Infobox musical artist": 25,
           "Infobox academic": 1,
           "Infobox artist": 1,
           "Infobox military person": 1
@@ -1808,23 +1805,23 @@
         "subCluster": {
           "byClass": null,
           "byCategoryOnly": {
-            "n": 150,
-            "boxed": 77,
-            "coverage": 0.5133333333333333,
+            "n": 144,
+            "boxed": 72,
+            "coverage": 0.5,
             "dominant": {
               "template": "Infobox person",
               "count": 44
             },
-            "dominantShare": 0.5714285714285714
+            "dominantShare": 0.6111111111111112
           }
         },
         "bareCluster": [],
         "bare": [
-          "Carousel Kings",
           "Forrest McClendon",
           "Jack Behrens",
           "Vi Burnside",
-          "Alan Wagner (baritone)"
+          "Alan Wagner (baritone)",
+          "André Courville"
         ]
       }
     },
@@ -2313,8 +2310,8 @@
         "template": "exact"
       },
       "evidence": {
-        "total": 43,
-        "coverage": 0.8604651162790697,
+        "total": 42,
+        "coverage": 0.8809523809523809,
         "dominant": {
           "template": "Infobox company",
           "count": 20
@@ -2359,9 +2356,9 @@
         "subCluster": {
           "byClass": null,
           "byCategoryOnly": {
-            "n": 43,
+            "n": 42,
             "boxed": 37,
-            "coverage": 0.8604651162790697,
+            "coverage": 0.8809523809523809,
             "dominant": {
               "template": "Infobox company",
               "count": 20
@@ -2373,9 +2370,9 @@
         "bare": [
           "Cornish & Bruce",
           "Deniliquin and Moama Railway Company",
-          "List of former Australian railway companies",
           "Melbourne and Hobson's Bay Railway Company",
-          "Melbourne and Suburban Railway Company"
+          "Melbourne and Suburban Railway Company",
+          "Regional Rail Logistics"
         ]
       }
     },
@@ -2387,15 +2384,15 @@
       },
       "verdict": "recommend",
       "template": "Infobox person",
-      "confidence": "medium",
+      "confidence": "high",
       "outcome": "fail",
       "axes": {
         "whether": "pass",
         "template": "family"
       },
       "evidence": {
-        "total": 149,
-        "coverage": 0.8926174496644296,
+        "total": 139,
+        "coverage": 0.935251798561151,
         "dominant": {
           "template": "Infobox person",
           "count": 78
@@ -2403,14 +2400,14 @@
         "peerPool": 150,
         "censusPeers": 150,
         "stoppedEarly": false,
-        "withInfobox": 133,
-        "dominanceShare": 0.5864661654135338,
+        "withInfobox": 130,
+        "dominanceShare": 0.6,
         "templateAdvice": {
           "status": "dominant",
           "template": "Infobox person",
-          "share": 0.5864661654135338,
+          "share": 0.6,
           "count": 78,
-          "boxed": 133,
+          "boxed": 130,
           "candidates": [
             {
               "template": "Infobox person",
@@ -2418,7 +2415,7 @@
             },
             {
               "template": "Infobox officeholder",
-              "count": 46
+              "count": 43
             },
             {
               "template": "Infobox musical artist",
@@ -2431,7 +2428,7 @@
         },
         "distribution": {
           "Infobox person": 78,
-          "Infobox officeholder": 46,
+          "Infobox officeholder": 43,
           "Infobox musical artist": 2,
           "Infobox academic": 2,
           "Infobox chess biography": 2,
@@ -2442,23 +2439,23 @@
         "subCluster": {
           "byClass": null,
           "byCategoryOnly": {
-            "n": 149,
-            "boxed": 133,
-            "coverage": 0.8926174496644296,
+            "n": 139,
+            "boxed": 130,
+            "coverage": 0.935251798561151,
             "dominant": {
               "template": "Infobox person",
               "count": 78
             },
-            "dominantShare": 0.5864661654135338
+            "dominantShare": 0.6
           }
         },
         "bareCluster": [],
         "bare": [
-          "Cabinet (government)",
-          "Cabinet collective responsibility",
-          "Council of Ministers",
-          "Individual ministerial responsibility",
-          "Ministry (collective executive)"
+          "Babiiha Jane Alisemera",
+          "Benson Lugwar",
+          "Besueri Kiwanuka Lusse Mulondo",
+          "Ekwau Ibi Florence",
+          "John Kabaireho"
         ]
       }
     },
@@ -2477,8 +2474,8 @@
         "template": "exact"
       },
       "evidence": {
-        "total": 95,
-        "coverage": 0.8421052631578947,
+        "total": 94,
+        "coverage": 0.8404255319148937,
         "dominant": {
           "template": "Infobox person",
           "count": 41
@@ -2486,14 +2483,14 @@
         "peerPool": 95,
         "censusPeers": 95,
         "stoppedEarly": false,
-        "withInfobox": 80,
-        "dominanceShare": 0.5125,
+        "withInfobox": 79,
+        "dominanceShare": 0.5189873417721519,
         "templateAdvice": {
           "status": "dominant",
           "template": "Infobox person",
-          "share": 0.5125,
+          "share": 0.5189873417721519,
           "count": 41,
-          "boxed": 80,
+          "boxed": 79,
           "candidates": [
             {
               "template": "Infobox person",
@@ -2519,20 +2516,20 @@
           "Infobox football biography": 4,
           "Infobox ice hockey biography": 2,
           "Infobox rugby league biography": 2,
-          "Infobox football club": 1,
-          "Infobox professional wrestler": 1
+          "Infobox professional wrestler": 1,
+          "Infobox table tennis player": 1
         },
         "subCluster": {
           "byClass": null,
           "byCategoryOnly": {
-            "n": 95,
-            "boxed": 80,
-            "coverage": 0.8421052631578947,
+            "n": 94,
+            "boxed": 79,
+            "coverage": 0.8404255319148937,
             "dominant": {
               "template": "Infobox person",
               "count": 41
             },
-            "dominantShare": 0.5125
+            "dominantShare": 0.5189873417721519
           }
         },
         "bareCluster": [],
@@ -2560,8 +2557,8 @@
         "template": "exact"
       },
       "evidence": {
-        "total": 148,
-        "coverage": 0.7162162162162162,
+        "total": 145,
+        "coverage": 0.7310344827586207,
         "dominant": {
           "template": "Infobox galaxy",
           "count": 91
@@ -2607,9 +2604,9 @@
         "subCluster": {
           "byClass": null,
           "byCategoryOnly": {
-            "n": 148,
+            "n": 145,
             "boxed": 106,
-            "coverage": 0.7162162162162162,
+            "coverage": 0.7310344827586207,
             "dominant": {
               "template": "Infobox galaxy",
               "count": 91
@@ -2798,8 +2795,8 @@
         "template": "exact"
       },
       "evidence": {
-        "total": 99,
-        "coverage": 0.5858585858585859,
+        "total": 98,
+        "coverage": 0.5918367346938775,
         "dominant": {
           "template": "Infobox galaxy",
           "count": 53
@@ -2842,9 +2839,9 @@
         "subCluster": {
           "byClass": null,
           "byCategoryOnly": {
-            "n": 99,
+            "n": 98,
             "boxed": 58,
-            "coverage": 0.5858585858585859,
+            "coverage": 0.5918367346938775,
             "dominant": {
               "template": "Infobox galaxy",
               "count": 53
@@ -2877,8 +2874,8 @@
         "template": "exact"
       },
       "evidence": {
-        "total": 97,
-        "coverage": 0.6701030927835051,
+        "total": 96,
+        "coverage": 0.6770833333333334,
         "dominant": {
           "template": "Infobox galaxy",
           "count": 58
@@ -2923,9 +2920,9 @@
         "subCluster": {
           "byClass": null,
           "byCategoryOnly": {
-            "n": 97,
+            "n": 96,
             "boxed": 65,
-            "coverage": 0.6701030927835051,
+            "coverage": 0.6770833333333334,
             "dominant": {
               "template": "Infobox galaxy",
               "count": 58
@@ -2958,8 +2955,8 @@
         "template": "exact"
       },
       "evidence": {
-        "total": 100,
-        "coverage": 0.51,
+        "total": 97,
+        "coverage": 0.5257731958762887,
         "dominant": {
           "template": "Infobox galaxy",
           "count": 40
@@ -3004,9 +3001,9 @@
         "subCluster": {
           "byClass": null,
           "byCategoryOnly": {
-            "n": 100,
+            "n": 97,
             "boxed": 51,
-            "coverage": 0.51,
+            "coverage": 0.5257731958762887,
             "dominant": {
               "template": "Infobox galaxy",
               "count": 40
@@ -3039,8 +3036,8 @@
         "template": "exact"
       },
       "evidence": {
-        "total": 39,
-        "coverage": 0.8717948717948718,
+        "total": 38,
+        "coverage": 0.8947368421052632,
         "dominant": {
           "template": "Infobox urban feature",
           "count": 26
@@ -3084,9 +3081,9 @@
         "subCluster": {
           "byClass": null,
           "byCategoryOnly": {
-            "n": 39,
+            "n": 38,
             "boxed": 34,
-            "coverage": 0.8717948717948718,
+            "coverage": 0.8947368421052632,
             "dominant": {
               "template": "Infobox urban feature",
               "count": 26
@@ -3096,7 +3093,6 @@
         },
         "bareCluster": [],
         "bare": [
-          "List of obelisks in Rome",
           "Piazza Benedetto Cairoli",
           "Piazza della Libertà, Rome",
           "Piazza di San Macuto",
@@ -3332,8 +3328,8 @@
         "template": "exact"
       },
       "evidence": {
-        "total": 23,
-        "coverage": 0.5652173913043478,
+        "total": 22,
+        "coverage": 0.5909090909090909,
         "dominant": {
           "template": "Infobox company",
           "count": 10
@@ -3376,9 +3372,9 @@
         "subCluster": {
           "byClass": null,
           "byCategoryOnly": {
-            "n": 23,
+            "n": 22,
             "boxed": 13,
-            "coverage": 0.5652173913043478,
+            "coverage": 0.5909090909090909,
             "dominant": {
               "template": "Infobox company",
               "count": 10
@@ -3389,10 +3385,10 @@
         "bareCluster": [],
         "bare": [
           "Gorreana",
-          "List of tea companies",
           "Rakura tea",
           "Tanganda Tea",
-          "Bombilla"
+          "Bombilla",
+          "Establecimiento Las Marías"
         ]
       }
     },
@@ -3411,8 +3407,8 @@
         "template": "exact"
       },
       "evidence": {
-        "total": 149,
-        "coverage": 0.8322147651006712,
+        "total": 146,
+        "coverage": 0.8287671232876712,
         "dominant": {
           "template": "Infobox person",
           "count": 61
@@ -3420,14 +3416,14 @@
         "peerPool": 150,
         "censusPeers": 150,
         "stoppedEarly": false,
-        "withInfobox": 124,
-        "dominanceShare": 0.49193548387096775,
+        "withInfobox": 121,
+        "dominanceShare": 0.5041322314049587,
         "templateAdvice": {
-          "status": "split",
+          "status": "dominant",
           "template": "Infobox person",
-          "share": 0.8333333333333334,
-          "count": 35,
-          "boxed": 42,
+          "share": 0.5041322314049587,
+          "count": 61,
+          "boxed": 121,
           "candidates": [
             {
               "template": "Infobox person",
@@ -3435,23 +3431,21 @@
             },
             {
               "template": "Infobox artist",
-              "count": 36
+              "count": 35
             },
             {
               "template": "Infobox comics creator",
               "count": 22
             }
           ],
-          "basis": "tightest-tier",
-          "tier": 1,
-          "poolShare": 0.49193548387096775,
-          "poolTemplate": "Infobox person"
+          "basis": "whole-pool",
+          "tier": null,
+          "base": null
         },
         "distribution": {
           "Infobox person": 61,
-          "Infobox artist": 36,
+          "Infobox artist": 35,
           "Infobox comics creator": 22,
-          "Infobox organization": 2,
           "Infobox scientist": 1,
           "Infobox officeholder": 1,
           "Infobox academic": 1
@@ -3459,14 +3453,14 @@
         "subCluster": {
           "byClass": null,
           "byCategoryOnly": {
-            "n": 149,
-            "boxed": 124,
-            "coverage": 0.8322147651006712,
+            "n": 146,
+            "boxed": 121,
+            "coverage": 0.8287671232876712,
             "dominant": {
               "template": "Infobox person",
               "count": 61
             },
-            "dominantShare": 0.49193548387096775
+            "dominantShare": 0.5041322314049587
           }
         },
         "bareCluster": [],
@@ -3576,8 +3570,8 @@
         "template": "exact"
       },
       "evidence": {
-        "total": 61,
-        "coverage": 0.8852459016393442,
+        "total": 60,
+        "coverage": 0.8833333333333333,
         "dominant": {
           "template": "Infobox television",
           "count": 21
@@ -3585,8 +3579,8 @@
         "peerPool": 69,
         "censusPeers": 69,
         "stoppedEarly": false,
-        "withInfobox": 54,
-        "dominanceShare": 0.3888888888888889,
+        "withInfobox": 53,
+        "dominanceShare": 0.39622641509433965,
         "templateAdvice": {
           "status": "split",
           "template": "Infobox television",
@@ -3609,7 +3603,7 @@
           ],
           "basis": "tightest-tier",
           "tier": 3,
-          "poolShare": 0.3888888888888889,
+          "poolShare": 0.39622641509433965,
           "poolTemplate": "Infobox television"
         },
         "distribution": {
@@ -3625,14 +3619,14 @@
         "subCluster": {
           "byClass": null,
           "byCategoryOnly": {
-            "n": 61,
-            "boxed": 54,
-            "coverage": 0.8852459016393442,
+            "n": 60,
+            "boxed": 53,
+            "coverage": 0.8833333333333333,
             "dominant": {
               "template": "Infobox television",
               "count": 21
             },
-            "dominantShare": 0.3888888888888889
+            "dominantShare": 0.39622641509433965
           }
         },
         "bareCluster": [],
@@ -3821,27 +3815,27 @@
         "template": "exact"
       },
       "evidence": {
-        "total": 32,
-        "coverage": 0.90625,
+        "total": 31,
+        "coverage": 0.9032258064516129,
         "dominant": {
           "template": "Infobox person",
-          "count": 17
+          "count": 16
         },
         "peerPool": 42,
         "censusPeers": 42,
         "stoppedEarly": false,
-        "withInfobox": 29,
-        "dominanceShare": 0.5862068965517241,
+        "withInfobox": 28,
+        "dominanceShare": 0.5714285714285714,
         "templateAdvice": {
           "status": "dominant",
           "template": "Infobox person",
-          "share": 0.5862068965517241,
-          "count": 17,
-          "boxed": 29,
+          "share": 0.5714285714285714,
+          "count": 16,
+          "boxed": 28,
           "candidates": [
             {
               "template": "Infobox person",
-              "count": 17
+              "count": 16
             },
             {
               "template": "Infobox officeholder",
@@ -3857,7 +3851,7 @@
           "base": null
         },
         "distribution": {
-          "Infobox person": 17,
+          "Infobox person": 16,
           "Infobox officeholder": 4,
           "Infobox artist": 3,
           "Infobox professional wrestler": 2,
@@ -3867,14 +3861,14 @@
         "subCluster": {
           "byClass": null,
           "byCategoryOnly": {
-            "n": 32,
-            "boxed": 29,
-            "coverage": 0.90625,
+            "n": 31,
+            "boxed": 28,
+            "coverage": 0.9032258064516129,
             "dominant": {
               "template": "Infobox person",
-              "count": 17
+              "count": 16
             },
-            "dominantShare": 0.5862068965517241
+            "dominantShare": 0.5714285714285714
           }
         },
         "bareCluster": [],
@@ -3900,8 +3894,8 @@
         "template": "exact"
       },
       "evidence": {
-        "total": 148,
-        "coverage": 0.7297297297297297,
+        "total": 147,
+        "coverage": 0.7346938775510204,
         "dominant": {
           "template": "Infobox person",
           "count": 44
@@ -3947,9 +3941,9 @@
         "subCluster": {
           "byClass": null,
           "byCategoryOnly": {
-            "n": 148,
+            "n": 147,
             "boxed": 108,
-            "coverage": 0.7297297297297297,
+            "coverage": 0.7346938775510204,
             "dominant": {
               "template": "Infobox person",
               "count": 44
@@ -3982,8 +3976,8 @@
         "template": "exact"
       },
       "evidence": {
-        "total": 150,
-        "coverage": 0.9666666666666667,
+        "total": 148,
+        "coverage": 0.972972972972973,
         "dominant": {
           "template": "Infobox officeholder",
           "count": 136
@@ -3991,14 +3985,14 @@
         "peerPool": 150,
         "censusPeers": 150,
         "stoppedEarly": false,
-        "withInfobox": 145,
-        "dominanceShare": 0.9379310344827586,
+        "withInfobox": 144,
+        "dominanceShare": 0.9444444444444444,
         "templateAdvice": {
           "status": "dominant",
           "template": "Infobox officeholder",
-          "share": 0.9379310344827586,
+          "share": 0.9444444444444444,
           "count": 136,
-          "boxed": 145,
+          "boxed": 144,
           "candidates": [
             {
               "template": "Infobox officeholder",
@@ -4021,26 +4015,24 @@
           "Infobox officeholder": 136,
           "Infobox person": 4,
           "Infobox military person": 3,
-          "Infobox military conflict": 1,
           "Infobox manner of address": 1
         },
         "subCluster": {
           "byClass": null,
           "byCategoryOnly": {
-            "n": 150,
-            "boxed": 145,
-            "coverage": 0.9666666666666667,
+            "n": 148,
+            "boxed": 144,
+            "coverage": 0.972972972972973,
             "dominant": {
               "template": "Infobox officeholder",
               "count": 136
             },
-            "dominantShare": 0.9379310344827586
+            "dominantShare": 0.9444444444444444
           }
         },
         "bareCluster": [],
         "bare": [
           "Masaharu Kono",
-          "List of ambassadors of Japan to Italy",
           "Shin'ichirō Kurino",
           "Ion Țurai",
           "Olav Sandvik"
@@ -4062,8 +4054,8 @@
         "template": "exact"
       },
       "evidence": {
-        "total": 145,
-        "coverage": 0.6413793103448275,
+        "total": 142,
+        "coverage": 0.6408450704225352,
         "dominant": {
           "template": "Infobox person",
           "count": 76
@@ -4071,14 +4063,14 @@
         "peerPool": 145,
         "censusPeers": 145,
         "stoppedEarly": false,
-        "withInfobox": 93,
-        "dominanceShare": 0.8172043010752689,
+        "withInfobox": 91,
+        "dominanceShare": 0.8351648351648352,
         "templateAdvice": {
           "status": "dominant",
           "template": "Infobox person",
-          "share": 0.8172043010752689,
+          "share": 0.8351648351648352,
           "count": 76,
-          "boxed": 93,
+          "boxed": 91,
           "candidates": [
             {
               "template": "Infobox person",
@@ -4089,7 +4081,7 @@
               "count": 5
             },
             {
-              "template": "Infobox film",
+              "template": "Infobox artist",
               "count": 2
             }
           ],
@@ -4100,24 +4092,24 @@
         "distribution": {
           "Infobox person": 76,
           "Infobox officeholder": 5,
-          "Infobox film": 2,
           "Infobox artist": 2,
           "Infobox academic": 2,
           "Infobox civilian attack": 1,
           "Infobox scientist": 1,
-          "Infobox clergy": 1
+          "Infobox clergy": 1,
+          "Infobox musical artist": 1
         },
         "subCluster": {
           "byClass": null,
           "byCategoryOnly": {
-            "n": 145,
-            "boxed": 93,
-            "coverage": 0.6413793103448275,
+            "n": 142,
+            "boxed": 91,
+            "coverage": 0.6408450704225352,
             "dominant": {
               "template": "Infobox person",
               "count": 76
             },
-            "dominantShare": 0.8172043010752689
+            "dominantShare": 0.8351648351648352
           }
         },
         "bareCluster": [],
@@ -4145,8 +4137,8 @@
         "template": "exact"
       },
       "evidence": {
-        "total": 109,
-        "coverage": 0.7064220183486238,
+        "total": 107,
+        "coverage": 0.719626168224299,
         "dominant": {
           "template": "Infobox U.S. legislation",
           "count": 57
@@ -4193,9 +4185,9 @@
         "subCluster": {
           "byClass": null,
           "byCategoryOnly": {
-            "n": 109,
+            "n": 107,
             "boxed": 77,
-            "coverage": 0.7064220183486238,
+            "coverage": 0.719626168224299,
             "dominant": {
               "template": "Infobox U.S. legislation",
               "count": 57
@@ -4228,8 +4220,8 @@
         "template": "exact"
       },
       "evidence": {
-        "total": 118,
-        "coverage": 0.9067796610169492,
+        "total": 116,
+        "coverage": 0.9137931034482759,
         "dominant": {
           "template": "Infobox restaurant",
           "count": 74
@@ -4237,14 +4229,14 @@
         "peerPool": 122,
         "censusPeers": 122,
         "stoppedEarly": false,
-        "withInfobox": 107,
-        "dominanceShare": 0.6915887850467289,
+        "withInfobox": 106,
+        "dominanceShare": 0.6981132075471698,
         "templateAdvice": {
           "status": "dominant",
           "template": "Infobox restaurant",
-          "share": 0.6915887850467289,
+          "share": 0.6981132075471698,
           "count": 74,
-          "boxed": 107,
+          "boxed": 106,
           "candidates": [
             {
               "template": "Infobox restaurant",
@@ -4268,20 +4260,19 @@
           "Infobox company": 27,
           "Infobox NRHP": 3,
           "Infobox civilian attack": 1,
-          "Infobox venue": 1,
-          "Infobox culinary career": 1
+          "Infobox venue": 1
         },
         "subCluster": {
           "byClass": null,
           "byCategoryOnly": {
-            "n": 118,
-            "boxed": 107,
-            "coverage": 0.9067796610169492,
+            "n": 116,
+            "boxed": 106,
+            "coverage": 0.9137931034482759,
             "dominant": {
               "template": "Infobox restaurant",
               "count": 74
             },
-            "dominantShare": 0.6915887850467289
+            "dominantShare": 0.6981132075471698
           }
         },
         "bareCluster": [],
@@ -4309,8 +4300,8 @@
         "template": "exact"
       },
       "evidence": {
-        "total": 121,
-        "coverage": 0.8677685950413223,
+        "total": 120,
+        "coverage": 0.875,
         "dominant": {
           "template": "Infobox book",
           "count": 104
@@ -4347,9 +4338,9 @@
         "subCluster": {
           "byClass": null,
           "byCategoryOnly": {
-            "n": 121,
+            "n": 120,
             "boxed": 105,
-            "coverage": 0.8677685950413223,
+            "coverage": 0.875,
             "dominant": {
               "template": "Infobox book",
               "count": 104
@@ -4373,17 +4364,17 @@
         "expected": "Infobox company",
         "labelSource": "editor-choice (stale tag)"
       },
-      "verdict": "weak-signal",
+      "verdict": "recommend",
       "template": "Infobox publisher",
       "confidence": "medium",
-      "outcome": "abstain",
+      "outcome": "fail",
       "axes": {
-        "whether": "abstain",
+        "whether": "pass",
         "template": "family"
       },
       "evidence": {
-        "total": 30,
-        "coverage": 0.6666666666666666,
+        "total": 28,
+        "coverage": 0.7142857142857143,
         "dominant": {
           "template": "Infobox publisher",
           "count": 11
@@ -4426,9 +4417,9 @@
         "subCluster": {
           "byClass": null,
           "byCategoryOnly": {
-            "n": 30,
+            "n": 28,
             "boxed": 20,
-            "coverage": 0.6666666666666666,
+            "coverage": 0.7142857142857143,
             "dominant": {
               "template": "Infobox publisher",
               "count": 11
@@ -4461,8 +4452,8 @@
         "template": "exact"
       },
       "evidence": {
-        "total": 131,
-        "coverage": 0.8625954198473282,
+        "total": 130,
+        "coverage": 0.8615384615384616,
         "dominant": {
           "template": "Infobox company",
           "count": 53
@@ -4470,8 +4461,8 @@
         "peerPool": 134,
         "censusPeers": 134,
         "stoppedEarly": false,
-        "withInfobox": 113,
-        "dominanceShare": 0.4690265486725664,
+        "withInfobox": 112,
+        "dominanceShare": 0.4732142857142857,
         "templateAdvice": {
           "status": "split",
           "template": "Infobox restaurant",
@@ -4494,7 +4485,7 @@
           ],
           "basis": "tightest-tier",
           "tier": 1,
-          "poolShare": 0.4690265486725664,
+          "poolShare": 0.4732142857142857,
           "poolTemplate": "Infobox company"
         },
         "distribution": {
@@ -4502,22 +4493,22 @@
           "Infobox restaurant": 48,
           "Infobox food": 4,
           "Infobox venue": 2,
-          "Infobox culinary career": 1,
           "Infobox NRHP": 1,
           "Infobox settlement": 1,
-          "Infobox islands": 1
+          "Infobox islands": 1,
+          "Infobox historic site": 1
         },
         "subCluster": {
           "byClass": null,
           "byCategoryOnly": {
-            "n": 131,
-            "boxed": 113,
-            "coverage": 0.8625954198473282,
+            "n": 130,
+            "boxed": 112,
+            "coverage": 0.8615384615384616,
             "dominant": {
               "template": "Infobox company",
               "count": 53
             },
-            "dominantShare": 0.4690265486725664
+            "dominantShare": 0.4732142857142857
           }
         },
         "bareCluster": [],
@@ -4787,8 +4778,8 @@
         "template": "exact"
       },
       "evidence": {
-        "total": 74,
-        "coverage": 0.7297297297297297,
+        "total": 71,
+        "coverage": 0.7464788732394366,
         "dominant": {
           "template": "Infobox election",
           "count": 30
@@ -4796,14 +4787,14 @@
         "peerPool": 80,
         "censusPeers": 80,
         "stoppedEarly": false,
-        "withInfobox": 54,
-        "dominanceShare": 0.5555555555555556,
+        "withInfobox": 53,
+        "dominanceShare": 0.5660377358490566,
         "templateAdvice": {
           "status": "dominant",
           "template": "Infobox election",
-          "share": 0.5555555555555556,
+          "share": 0.5660377358490566,
           "count": 30,
-          "boxed": 54,
+          "boxed": 53,
           "candidates": [
             {
               "template": "Infobox election",
@@ -4829,8 +4820,8 @@
           "Infobox church": 2,
           "Infobox earthquake": 1,
           "Infobox civilian attack": 1,
-          "Infobox royalty": 1,
-          "Infobox bridge": 1
+          "Infobox bridge": 1,
+          "Infobox university": 1
         },
         "subCluster": {
           "byClass": {
@@ -4844,14 +4835,14 @@
             "dominantShare": 1
           },
           "byCategoryOnly": {
-            "n": 43,
-            "boxed": 24,
-            "coverage": 0.5581395348837209,
+            "n": 40,
+            "boxed": 23,
+            "coverage": 0.575,
             "dominant": {
               "template": "Infobox papal conclave",
               "count": 10
             },
-            "dominantShare": 0.4166666666666667
+            "dominantShare": 0.43478260869565216
           }
         },
         "bareCluster": [],
@@ -4879,8 +4870,8 @@
         "template": "exact"
       },
       "evidence": {
-        "total": 61,
-        "coverage": 0.7540983606557377,
+        "total": 60,
+        "coverage": 0.7666666666666667,
         "dominant": {
           "template": "Infobox election",
           "count": 30
@@ -4934,9 +4925,9 @@
             "dominantShare": 1
           },
           "byCategoryOnly": {
-            "n": 30,
+            "n": 29,
             "boxed": 16,
-            "coverage": 0.5333333333333333,
+            "coverage": 0.5517241379310345,
             "dominant": {
               "template": "Infobox papal conclave",
               "count": 10
@@ -5117,7 +5108,7 @@
         "labelSource": "doc-demo (institution, 0/7 boxed)"
       },
       "verdict": "weak-signal",
-      "template": "Infobox royalty",
+      "template": "Infobox legislature",
       "confidence": "medium",
       "outcome": "abstain",
       "axes": {
@@ -5125,28 +5116,24 @@
         "template": null
       },
       "evidence": {
-        "total": 58,
-        "coverage": 0.3103448275862069,
+        "total": 53,
+        "coverage": 0.2641509433962264,
         "dominant": {
-          "template": "Infobox royalty",
+          "template": "Infobox legislature",
           "count": 3
         },
         "peerPool": 60,
         "censusPeers": 60,
         "stoppedEarly": false,
-        "withInfobox": 18,
-        "dominanceShare": 0.16666666666666666,
+        "withInfobox": 14,
+        "dominanceShare": 0.21428571428571427,
         "templateAdvice": {
           "status": "split",
-          "template": "Infobox royalty",
-          "share": 1,
+          "template": "Infobox legislature",
+          "share": 0.21428571428571427,
           "count": 3,
-          "boxed": 3,
+          "boxed": 14,
           "candidates": [
-            {
-              "template": "Infobox royalty",
-              "count": 3
-            },
             {
               "template": "Infobox legislature",
               "count": 3
@@ -5154,34 +5141,36 @@
             {
               "template": "Infobox European Parliament constituency",
               "count": 3
+            },
+            {
+              "template": "Infobox monarchy",
+              "count": 3
             }
           ],
-          "basis": "tightest-tier",
-          "tier": 2,
-          "poolShare": 0.16666666666666666,
-          "poolTemplate": "Infobox royalty"
+          "basis": "whole-pool",
+          "tier": null
         },
         "distribution": {
-          "Infobox royalty": 3,
           "Infobox legislature": 3,
           "Infobox European Parliament constituency": 3,
           "Infobox monarchy": 3,
-          "Infobox": 2,
           "Infobox Chinese": 1,
+          "Infobox": 1,
           "Infobox event": 1,
-          "Infobox referendum": 1
+          "Infobox referendum": 1,
+          "Infobox family": 1
         },
         "subCluster": {
           "byClass": null,
           "byCategoryOnly": {
-            "n": 58,
-            "boxed": 18,
-            "coverage": 0.3103448275862069,
+            "n": 53,
+            "boxed": 14,
+            "coverage": 0.2641509433962264,
             "dominant": {
-              "template": "Infobox royalty",
+              "template": "Infobox legislature",
               "count": 3
             },
-            "dominantShare": 0.16666666666666666
+            "dominantShare": 0.21428571428571427
           }
         },
         "bareCluster": [],
@@ -5209,8 +5198,8 @@
         "template": null
       },
       "evidence": {
-        "total": 146,
-        "coverage": 0.5616438356164384,
+        "total": 142,
+        "coverage": 0.5563380281690141,
         "dominant": {
           "template": "Infobox election",
           "count": 26
@@ -5218,14 +5207,14 @@
         "peerPool": 150,
         "censusPeers": 150,
         "stoppedEarly": false,
-        "withInfobox": 82,
-        "dominanceShare": 0.3170731707317073,
+        "withInfobox": 79,
+        "dominanceShare": 0.3291139240506329,
         "templateAdvice": {
           "status": "split",
           "template": "Infobox military conflict",
-          "share": 0.5833333333333334,
+          "share": 0.7777777777777778,
           "count": 7,
-          "boxed": 12,
+          "boxed": 9,
           "candidates": [
             {
               "template": "Infobox election",
@@ -5242,7 +5231,7 @@
           ],
           "basis": "tightest-tier",
           "tier": 3,
-          "poolShare": 0.3170731707317073,
+          "poolShare": 0.3291139240506329,
           "poolTemplate": "Infobox election"
         },
         "distribution": {
@@ -5251,9 +5240,9 @@
           "Infobox event": 11,
           "Infobox military conflict": 7,
           "Infobox German place": 7,
-          "Infobox royalty": 3,
           "Infobox organization": 2,
-          "Infobox military installation": 2
+          "Infobox military installation": 2,
+          "Infobox Chinese": 2
         },
         "subCluster": {
           "byClass": {
@@ -5267,14 +5256,14 @@
             "dominantShare": 0.4117647058823529
           },
           "byCategoryOnly": {
-            "n": 66,
-            "boxed": 48,
-            "coverage": 0.7272727272727273,
+            "n": 62,
+            "boxed": 45,
+            "coverage": 0.7258064516129032,
             "dominant": {
               "template": "Infobox election",
               "count": 26
             },
-            "dominantShare": 0.5416666666666666
+            "dominantShare": 0.5777777777777777
           }
         },
         "bareCluster": [],
@@ -5302,8 +5291,8 @@
         "template": null
       },
       "evidence": {
-        "total": 107,
-        "coverage": 0.5046728971962616,
+        "total": 106,
+        "coverage": 0.5094339622641509,
         "dominant": {
           "template": "Infobox election",
           "count": 26
@@ -5351,9 +5340,9 @@
         "subCluster": {
           "byClass": null,
           "byCategoryOnly": {
-            "n": 107,
+            "n": 106,
             "boxed": 54,
-            "coverage": 0.5046728971962616,
+            "coverage": 0.5094339622641509,
             "dominant": {
               "template": "Infobox election",
               "count": 26
@@ -5386,8 +5375,8 @@
         "template": null
       },
       "evidence": {
-        "total": 146,
-        "coverage": 0.9452054794520548,
+        "total": 140,
+        "coverage": 0.9428571428571428,
         "dominant": {
           "template": "Infobox officeholder",
           "count": 120
@@ -5395,14 +5384,14 @@
         "peerPool": 150,
         "censusPeers": 150,
         "stoppedEarly": false,
-        "withInfobox": 138,
-        "dominanceShare": 0.8695652173913043,
+        "withInfobox": 132,
+        "dominanceShare": 0.9090909090909091,
         "templateAdvice": {
           "status": "dominant",
           "template": "Infobox officeholder",
-          "share": 0.8695652173913043,
+          "share": 0.9090909090909091,
           "count": 120,
-          "boxed": 138,
+          "boxed": 132,
           "candidates": [
             {
               "template": "Infobox officeholder",
@@ -5425,23 +5414,23 @@
           "Infobox officeholder": 120,
           "Infobox military person": 4,
           "Infobox person": 3,
-          "Infobox comics character": 3,
-          "Infobox G.I. Joe character": 2,
           "Infobox criminal": 1,
           "Infobox college coach": 1,
-          "Infobox manner of address": 1
+          "Infobox manner of address": 1,
+          "Infobox SCOTUS Appointments": 1,
+          "Infobox gridiron football biography": 1
         },
         "subCluster": {
           "byClass": null,
           "byCategoryOnly": {
-            "n": 146,
-            "boxed": 138,
-            "coverage": 0.9452054794520548,
+            "n": 140,
+            "boxed": 132,
+            "coverage": 0.9428571428571428,
             "dominant": {
               "template": "Infobox officeholder",
               "count": 120
             },
-            "dominantShare": 0.8695652173913043
+            "dominantShare": 0.9090909090909091
           }
         },
         "bareCluster": [],
@@ -5469,8 +5458,8 @@
         "template": null
       },
       "evidence": {
-        "total": 147,
-        "coverage": 0.9319727891156463,
+        "total": 141,
+        "coverage": 0.9290780141843972,
         "dominant": {
           "template": "Infobox officeholder",
           "count": 74
@@ -5478,14 +5467,14 @@
         "peerPool": 150,
         "censusPeers": 150,
         "stoppedEarly": false,
-        "withInfobox": 137,
-        "dominanceShare": 0.5401459854014599,
+        "withInfobox": 131,
+        "dominanceShare": 0.5648854961832062,
         "templateAdvice": {
           "status": "dominant",
           "template": "Infobox officeholder",
-          "share": 0.5401459854014599,
+          "share": 0.5648854961832062,
           "count": 74,
-          "boxed": 137,
+          "boxed": 131,
           "candidates": [
             {
               "template": "Infobox officeholder",
@@ -5510,21 +5499,21 @@
           "Infobox scientist": 14,
           "Infobox military person": 11,
           "Infobox academic": 4,
-          "Infobox comics character": 3,
-          "Infobox G.I. Joe character": 2,
-          "Infobox SCOTUS Appointments": 1
+          "Infobox SCOTUS Appointments": 1,
+          "Infobox gridiron football biography": 1,
+          "Infobox sportsperson": 1
         },
         "subCluster": {
           "byClass": null,
           "byCategoryOnly": {
-            "n": 147,
-            "boxed": 137,
-            "coverage": 0.9319727891156463,
+            "n": 141,
+            "boxed": 131,
+            "coverage": 0.9290780141843972,
             "dominant": {
               "template": "Infobox officeholder",
               "count": 74
             },
-            "dominantShare": 0.5401459854014599
+            "dominantShare": 0.5648854961832062
           }
         },
         "bareCluster": [],
@@ -5552,8 +5541,8 @@
         "template": null
       },
       "evidence": {
-        "total": 89,
-        "coverage": 0.7303370786516854,
+        "total": 85,
+        "coverage": 0.7529411764705882,
         "dominant": {
           "template": "Infobox U.S. state",
           "count": 47
@@ -5561,14 +5550,14 @@
         "peerPool": 90,
         "censusPeers": 90,
         "stoppedEarly": false,
-        "withInfobox": 65,
-        "dominanceShare": 0.7230769230769231,
+        "withInfobox": 64,
+        "dominanceShare": 0.734375,
         "templateAdvice": {
           "status": "dominant",
           "template": "Infobox U.S. state",
-          "share": 0.7230769230769231,
+          "share": 0.734375,
           "count": 47,
-          "boxed": 65,
+          "boxed": 64,
           "candidates": [
             {
               "template": "Infobox U.S. state",
@@ -5609,14 +5598,14 @@
             "dominantShare": 0.9591836734693877
           },
           "byCategoryOnly": {
-            "n": 40,
-            "boxed": 16,
-            "coverage": 0.4,
+            "n": 36,
+            "boxed": 15,
+            "coverage": 0.4166666666666667,
             "dominant": {
               "template": "Infobox settlement",
               "count": 4
             },
-            "dominantShare": 0.25
+            "dominantShare": 0.26666666666666666
           }
         },
         "bareCluster": [],
@@ -5644,8 +5633,8 @@
         "template": null
       },
       "evidence": {
-        "total": 93,
-        "coverage": 0.7204301075268817,
+        "total": 88,
+        "coverage": 0.75,
         "dominant": {
           "template": "Infobox U.S. state",
           "count": 47
@@ -5653,14 +5642,14 @@
         "peerPool": 96,
         "censusPeers": 96,
         "stoppedEarly": false,
-        "withInfobox": 67,
-        "dominanceShare": 0.7014925373134329,
+        "withInfobox": 66,
+        "dominanceShare": 0.7121212121212122,
         "templateAdvice": {
           "status": "dominant",
           "template": "Infobox U.S. state",
-          "share": 0.7014925373134329,
+          "share": 0.7121212121212122,
           "count": 47,
-          "boxed": 67,
+          "boxed": 66,
           "candidates": [
             {
               "template": "Infobox U.S. state",
@@ -5701,23 +5690,23 @@
             "dominantShare": 0.9591836734693877
           },
           "byCategoryOnly": {
-            "n": 44,
-            "boxed": 18,
-            "coverage": 0.4090909090909091,
+            "n": 39,
+            "boxed": 17,
+            "coverage": 0.4358974358974359,
             "dominant": {
               "template": "Infobox settlement",
               "count": 4
             },
-            "dominantShare": 0.2222222222222222
+            "dominantShare": 0.23529411764705882
           }
         },
         "bareCluster": [],
         "bare": [
-          "Lois Jordan",
           "Sports in California",
           "Arborglyph",
           "Bucket of Blood Street",
-          "Buffalo jump"
+          "Buffalo jump",
+          "Chinook wind"
         ]
       }
     },
@@ -5816,8 +5805,8 @@
         "template": null
       },
       "evidence": {
-        "total": 143,
-        "coverage": 0.8181818181818182,
+        "total": 142,
+        "coverage": 0.823943661971831,
         "dominant": {
           "template": "Infobox food",
           "count": 94
@@ -5873,9 +5862,9 @@
             "dominantShare": 0.7777777777777778
           },
           "byCategoryOnly": {
-            "n": 78,
+            "n": 77,
             "boxed": 63,
-            "coverage": 0.8076923076923077,
+            "coverage": 0.8181818181818182,
             "dominant": {
               "template": "Infobox food",
               "count": 52
@@ -5908,34 +5897,34 @@
         "template": null
       },
       "evidence": {
-        "total": 65,
-        "coverage": 0.8461538461538461,
+        "total": 48,
+        "coverage": 0.8333333333333334,
         "dominant": {
           "template": "Infobox musical artist",
-          "count": 40
+          "count": 33
         },
         "peerPool": 67,
         "censusPeers": 67,
         "stoppedEarly": false,
-        "withInfobox": 55,
-        "dominanceShare": 0.7272727272727273,
+        "withInfobox": 40,
+        "dominanceShare": 0.825,
         "templateAdvice": {
           "status": "dominant",
           "template": "Infobox musical artist",
-          "share": 0.7272727272727273,
-          "count": 40,
-          "boxed": 55,
+          "share": 0.825,
+          "count": 33,
+          "boxed": 40,
           "candidates": [
             {
               "template": "Infobox musical artist",
-              "count": 40
-            },
-            {
-              "template": "Infobox person",
-              "count": 8
+              "count": 33
             },
             {
               "template": "Infobox company",
+              "count": 2
+            },
+            {
+              "template": "Infobox book",
               "count": 2
             }
           ],
@@ -5944,8 +5933,7 @@
           "base": "Infobox person"
         },
         "distribution": {
-          "Infobox musical artist": 40,
-          "Infobox person": 8,
+          "Infobox musical artist": 33,
           "Infobox company": 2,
           "Infobox book": 2,
           "Infobox song": 1,
@@ -5955,23 +5943,23 @@
         "subCluster": {
           "byClass": null,
           "byCategoryOnly": {
-            "n": 65,
-            "boxed": 55,
-            "coverage": 0.8461538461538461,
+            "n": 48,
+            "boxed": 40,
+            "coverage": 0.8333333333333334,
             "dominant": {
               "template": "Infobox musical artist",
-              "count": 40
+              "count": 33
             },
-            "dominantShare": 0.7272727272727273
+            "dominantShare": 0.825
           }
         },
         "bareCluster": [],
         "bare": [
           "The Scorpions (London band)",
-          "List of baroque pop artists",
           "Nirvana (British band)",
           "Billy & Lillie",
-          "3 Savile Row"
+          "3 Savile Row",
+          "Apple Corps v Apple Computer"
         ]
       }
     },
@@ -6073,8 +6061,8 @@
         "template": null
       },
       "evidence": {
-        "total": 51,
-        "coverage": 0.7058823529411765,
+        "total": 48,
+        "coverage": 0.75,
         "dominant": {
           "template": "Infobox river",
           "count": 22
@@ -6120,9 +6108,9 @@
         "subCluster": {
           "byClass": null,
           "byCategoryOnly": {
-            "n": 51,
+            "n": 48,
             "boxed": 36,
-            "coverage": 0.7058823529411765,
+            "coverage": 0.75,
             "dominant": {
               "template": "Infobox river",
               "count": 22
@@ -6133,10 +6121,10 @@
         "bareCluster": [],
         "bare": [
           "Cataracts of the Nile",
-          "List of rivers of Egypt",
           "Nahal Paran",
           "Wadi Allaqi",
-          "Wadi Feiran"
+          "Wadi Feiran",
+          "Wadi Mukattab"
         ]
       }
     },
@@ -6155,8 +6143,8 @@
         "template": null
       },
       "evidence": {
-        "total": 115,
-        "coverage": 0.5739130434782609,
+        "total": 113,
+        "coverage": 0.584070796460177,
         "dominant": {
           "template": "Infobox planet",
           "count": 38
@@ -6212,9 +6200,9 @@
             "dominantShare": 1
           },
           "byCategoryOnly": {
-            "n": 112,
+            "n": 110,
             "boxed": 63,
-            "coverage": 0.5625,
+            "coverage": 0.5727272727272728,
             "dominant": {
               "template": "Infobox planet",
               "count": 35
@@ -6337,8 +6325,8 @@
         "template": null
       },
       "evidence": {
-        "total": 143,
-        "coverage": 0.7622377622377622,
+        "total": 140,
+        "coverage": 0.7785714285714286,
         "dominant": {
           "template": "Infobox drink",
           "count": 68
@@ -6394,9 +6382,9 @@
             "dominantShare": 0.6415094339622641
           },
           "byCategoryOnly": {
-            "n": 69,
+            "n": 66,
             "boxed": 56,
-            "coverage": 0.8115942028985508,
+            "coverage": 0.8484848484848485,
             "dominant": {
               "template": "Infobox drink",
               "count": 34
@@ -6429,8 +6417,8 @@
         "template": null
       },
       "evidence": {
-        "total": 101,
-        "coverage": 0.9801980198019802,
+        "total": 100,
+        "coverage": 0.99,
         "dominant": {
           "template": "Infobox television episode",
           "count": 92
@@ -6474,9 +6462,9 @@
         "subCluster": {
           "byClass": null,
           "byCategoryOnly": {
-            "n": 101,
+            "n": 100,
             "boxed": 99,
-            "coverage": 0.9801980198019802,
+            "coverage": 0.99,
             "dominant": {
               "template": "Infobox television episode",
               "count": 92
@@ -6486,7 +6474,6 @@
         },
         "bareCluster": [],
         "bare": [
-          "List of Star Trek: The Next Generation episodes",
           "Night Terrors (Star Trek: The Next Generation)"
         ]
       }
@@ -6506,8 +6493,8 @@
         "template": null
       },
       "evidence": {
-        "total": 86,
-        "coverage": 0.9534883720930233,
+        "total": 85,
+        "coverage": 0.9529411764705882,
         "dominant": {
           "template": "Automatic taxobox",
           "count": 51
@@ -6515,14 +6502,14 @@
         "peerPool": 87,
         "censusPeers": 87,
         "stoppedEarly": false,
-        "withInfobox": 82,
-        "dominanceShare": 0.6219512195121951,
+        "withInfobox": 81,
+        "dominanceShare": 0.6296296296296297,
         "templateAdvice": {
           "status": "dominant",
           "template": "Automatic taxobox",
-          "share": 0.6219512195121951,
+          "share": 0.6296296296296297,
           "count": 51,
-          "boxed": 82,
+          "boxed": 81,
           "candidates": [
             {
               "template": "Automatic taxobox",
@@ -6554,14 +6541,14 @@
         "subCluster": {
           "byClass": null,
           "byCategoryOnly": {
-            "n": 86,
-            "boxed": 82,
-            "coverage": 0.9534883720930233,
+            "n": 85,
+            "boxed": 81,
+            "coverage": 0.9529411764705882,
             "dominant": {
               "template": "Automatic taxobox",
               "count": 51
             },
-            "dominantShare": 0.6219512195121951
+            "dominantShare": 0.6296296296296297
           }
         },
         "bareCluster": [],
@@ -6749,8 +6736,8 @@
         "template": null
       },
       "evidence": {
-        "total": 72,
-        "coverage": 0.7222222222222222,
+        "total": 68,
+        "coverage": 0.7058823529411765,
         "dominant": {
           "template": "Infobox MLB",
           "count": 13
@@ -6758,8 +6745,8 @@
         "peerPool": 74,
         "censusPeers": 74,
         "stoppedEarly": false,
-        "withInfobox": 52,
-        "dominanceShare": 0.25,
+        "withInfobox": 48,
+        "dominanceShare": 0.2708333333333333,
         "templateAdvice": {
           "status": "split",
           "template": "Infobox MLB",
@@ -6782,7 +6769,7 @@
           ],
           "basis": "tightest-tier",
           "tier": 3,
-          "poolShare": 0.25,
+          "poolShare": 0.2708333333333333,
           "poolTemplate": "Infobox MLB"
         },
         "distribution": {
@@ -6791,21 +6778,21 @@
           "Infobox football club": 4,
           "Infobox baseball team": 3,
           "Infobox gridiron football team": 3,
-          "Infobox person": 3,
           "Infobox company": 2,
-          "Infobox television channel": 2
+          "Infobox television channel": 2,
+          "Infobox sports team": 2
         },
         "subCluster": {
           "byClass": null,
           "byCategoryOnly": {
-            "n": 72,
-            "boxed": 52,
-            "coverage": 0.7222222222222222,
+            "n": 68,
+            "boxed": 48,
+            "coverage": 0.7058823529411765,
             "dominant": {
               "template": "Infobox MLB",
               "count": 13
             },
-            "dominantShare": 0.25
+            "dominantShare": 0.2708333333333333
           }
         },
         "bareCluster": [],
@@ -6979,8 +6966,8 @@
         "template": null
       },
       "evidence": {
-        "total": 148,
-        "coverage": 0.7905405405405406,
+        "total": 142,
+        "coverage": 0.8169014084507042,
         "dominant": {
           "template": "Infobox artwork",
           "count": 98
@@ -6988,14 +6975,14 @@
         "peerPool": 150,
         "censusPeers": 150,
         "stoppedEarly": false,
-        "withInfobox": 117,
-        "dominanceShare": 0.8376068376068376,
+        "withInfobox": 116,
+        "dominanceShare": 0.8448275862068966,
         "templateAdvice": {
           "status": "dominant",
           "template": "Infobox artwork",
-          "share": 0.8376068376068376,
+          "share": 0.8448275862068966,
           "count": 98,
-          "boxed": 117,
+          "boxed": 116,
           "candidates": [
             {
               "template": "Infobox artwork",
@@ -7021,20 +7008,20 @@
           "Infobox song": 2,
           "Infobox Doctor Who episode": 1,
           "Infobox event": 1,
-          "Infobox person": 1,
-          "Infobox bridge": 1
+          "Infobox bridge": 1,
+          "Infobox monument": 1
         },
         "subCluster": {
           "byClass": null,
           "byCategoryOnly": {
-            "n": 148,
-            "boxed": 117,
-            "coverage": 0.7905405405405406,
+            "n": 142,
+            "boxed": 116,
+            "coverage": 0.8169014084507042,
             "dominant": {
               "template": "Infobox artwork",
               "count": 98
             },
-            "dominantShare": 0.8376068376068376
+            "dominantShare": 0.8448275862068966
           }
         },
         "bareCluster": [],
@@ -7235,8 +7222,8 @@
         "template": null
       },
       "evidence": {
-        "total": 129,
-        "coverage": 0.8682170542635659,
+        "total": 128,
+        "coverage": 0.875,
         "dominant": {
           "template": "Infobox football tournament",
           "count": 41
@@ -7293,9 +7280,9 @@
             "dominantShare": 0.5161290322580645
           },
           "byCategoryOnly": {
-            "n": 97,
+            "n": 96,
             "boxed": 81,
-            "coverage": 0.8350515463917526,
+            "coverage": 0.84375,
             "dominant": {
               "template": "Infobox football tournament",
               "count": 25
@@ -7307,9 +7294,9 @@
         "bare": [
           "Economics of the FIFA World Cup",
           "History of the FIFA World Cup",
-          "List of FIFA World Cup hosts",
           "UEFA Amateur Cup",
-          "Badwater Ultramarathon"
+          "Badwater Ultramarathon",
+          "Canadian Football League Canada Day games"
         ]
       }
     },
@@ -7328,8 +7315,8 @@
         "template": "exact"
       },
       "evidence": {
-        "total": 18,
-        "coverage": 0.5555555555555556,
+        "total": 16,
+        "coverage": 0.625,
         "dominant": {
           "template": "Infobox university",
           "count": 9
@@ -7366,9 +7353,9 @@
         "subCluster": {
           "byClass": null,
           "byCategoryOnly": {
-            "n": 18,
+            "n": 16,
             "boxed": 10,
-            "coverage": 0.5555555555555556,
+            "coverage": 0.625,
             "dominant": {
               "template": "Infobox university",
               "count": 9

@@ -103,10 +103,14 @@ function digestHtml(d, wd) {
   const thumb = d.thumbnail
     ? `<img class="digest-thumb" src="${esc(d.thumbnail)}" alt="" loading="lazy">`
     : '';
-  const box =
-    d.existingInfobox && d.existingInfobox !== 'Infobox'
-      ? `<div class="digest-infobox">Has an infobox: ${tplLink(d.existingInfobox)}</div>`
-      : `<div class="digest-infobox none">No infobox detected</div>`;
+  // Any non-null existingInfobox is a real direct box: analyze.js drops the
+  // transitive phantoms (prop=templates reports {{Infobox}} via wrappers such
+  // as {{External media}}), and some articles genuinely use {{Infobox}}
+  // directly. No special-casing of the generic template here, so the digest
+  // can never disagree with an already-has-infobox verdict.
+  const box = d.existingInfobox
+    ? `<div class="digest-infobox">Has an infobox: ${tplLink(d.existingInfobox)}</div>`
+    : `<div class="digest-infobox none">No infobox detected</div>`;
   const extract = d.extract
     ? `<p class="digest-extract">${esc(d.extract.length > 400 ? d.extract.slice(0, 400) + '…' : d.extract)}</p>`
     : '';
@@ -238,9 +242,18 @@ function peerSamplesPanel(ev) {
 function skippedNote(ev) {
   const sk = ev.skipped ?? [];
   if (!sk.length) return '';
+  const LABELS = {
+    'person-mismatch': 'genre mismatch (people)',
+    list: 'list/index pages',
+    shortdesc: 'list/index shortdesc',
+    redirect: 'redirects',
+    disambiguation: 'disambiguation pages',
+    missing: 'missing pages',
+    ns: 'non-article pages',
+  };
   const byWhy = {};
   for (const s of sk) byWhy[s.why] = (byWhy[s.why] ?? 0) + 1;
-  const parts = Object.entries(byWhy).map(([w, n]) => `${n} ${w}`);
+  const parts = Object.entries(byWhy).map(([w, n]) => `${n} ${LABELS[w] ?? w}`);
   return `<p class="muted small">${sk.length} peers excluded from the census (${parts.join(', ')})</p>`;
 }
 

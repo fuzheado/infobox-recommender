@@ -96,11 +96,11 @@ The tool answers two questions, so it is scored on two:
 
 | axis | result |
 |---|---|
-| **Should it have an infobox?** | 32 correct · **2 wrong** · 30 honest abstentions — **94% of decisive** (23 validate cases + 1 unlabelled excluded) |
+| **Should it have an infobox?** | 34 correct · **2 wrong** · 28 honest abstentions — **94% of decisive** (23 validate cases + 1 unlabelled excluded) |
 | **Which template?** | 51 exact + 8 same-family = **97% related**; 2 unrelated |
 
 Scored the older way — one verdict, judged on its template alone — the same corpus
-reads 50 pass · 6 fail · 31 abstain, which is why the axes are quoted instead: that
+reads 50 pass · 8 fail · 29 abstain, which is why the axes are quoted instead: that
 single number penalises a correct "yes, this genre uses infoboxes" answer for naming
 a *variant* of the box ({{Infobox officeholder}} where an editor chose
 {{Infobox person}}).
@@ -180,9 +180,10 @@ selection rules, dual-runtime design, and the web service — is in
 ## Tests
 
 ```sh
-npm test          # 80 unit tests: primary-infobox selection, the template-family
+npm test          # 87 unit tests: primary-infobox selection, the template-family
                   # ladder, the two-axis decision, peer-sample ordering, the census
-                  # early stop, corpus labels, usage-log privacy/retention, rate
+                  # early stop, direct-wikitext infobox detection, person/list peer
+                  # filters, corpus labels, usage-log privacy/retention, rate
                   # limiting, random-article picker
 npm run eval       # full evaluation over the corpus (warm cache: <1s)
 npm run fixtures   # rebuild test/fixtures.json from the live backlog
