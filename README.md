@@ -186,11 +186,12 @@ selection rules, dual-runtime design, and the web service — is in
 ## Tests
 
 ```sh
-npm test          # 90 unit tests: primary-infobox selection, the template-family
+npm test          # 92 unit tests: primary-infobox selection, the template-family
                   # ladder, the two-axis decision, peer-sample ordering, the census
                   # early stop, direct-wikitext infobox detection, person/kind peer
-                  # filtering, region + template-precondition guards, corpus labels,
-                  # usage-log privacy/retention, rate limiting, random-article picker
+                  # filtering, temporal-category filtering, region + template-
+                  # precondition guards, corpus labels, usage-log privacy/retention,
+                  # rate limiting, random-article picker
 npm run eval       # full evaluation over the corpus (warm cache: <1s)
 npm run fixtures   # rebuild test/fixtures.json from the live backlog
 ```
