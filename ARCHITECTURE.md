@@ -427,6 +427,15 @@ is worth more in latency than that 6% suggests.
   are deliberately NOT denied (Wikidata puts cafés/bakeries/libraries under
   `building` and sports seasons under `event`, so a naive denylist produces
   false positives) — a positive entity-type compatibility model is future work.
+- **Empty or absent Wikidata item** (`wikidata.statements === 0`, or no
+  `wikibase_item` page property): peer discovery falls back to categories only
+  (no P31 siblings, no same-type pointers) and the person/genre,
+  region-specific and template-precondition guards are disabled, because they
+  all depend on the subject's P31/P17/claims. The digest shows a prominent
+  `⚠ Empty Wikidata item` warning and the CLI prints it too
+  (`wikidata.statements` is part of the JSON API). Categories, WikiProject
+  banners and the REST digest remain usable salvage signals; a fallback
+  person/country inference from those markers is future work.
 - **Global cohort categories** (`Buildings and structures completed in 1850`)
   still enter the pool; the region-specific template guard neutralises the
   worst symptom (a foreign-only template being recommended) but the mixed

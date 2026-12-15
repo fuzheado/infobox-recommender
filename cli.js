@@ -32,7 +32,11 @@ for (const t of titles) {
         w.classesTotal > 0
           ? `classes ${w.classesUsed}/${w.classesTotal} usable`
           : 'no P31 classes';
-      console.log(`  wikidata: P31 ×${w.p31} · P279 ×${w.p279} · ${used} · ${w.sparqlPeers} same-class peers`);
+      const stmts = Number.isFinite(w.statements) ? ` · ${w.statements} statements` : '';
+      console.log(`  wikidata: P31 ×${w.p31} · P279 ×${w.p279}${stmts} · ${used} · ${w.sparqlPeers} same-class peers`);
+      if (w.statements === 0) {
+        console.log('  ⚠ empty Wikidata item (zero statements): peer discovery is categories-only; person/genre, region and precondition guards are off');
+      }
     }
     if (r.comparison) {
       const c = r.comparison;

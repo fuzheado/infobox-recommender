@@ -148,7 +148,10 @@ with the article's are dropped, and a template used only by peers from other
 countries than the article's is never recommended (so an NRHP box cannot be
 suggested for a Singapore monument), nor is a template whose users share a
 heritage-designation statement the article lacks (so an NRHP box is not
-suggested for a place that is not a listed National Register site).
+suggested for a place that is not a listed National Register site). If the linked Wikidata item is missing or has **zero statements**, the report
+shows a prominent warning: peer discovery is category-only (no P31 siblings or
+same-type pointers) and the person/genre, region and precondition guards are
+off.
 
 The candidate pool is capped at **150 peers** — a cost bound, not a tuned
 parameter. Measured across the 88-case corpus (2026-10-05): verdicts are

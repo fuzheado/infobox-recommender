@@ -137,6 +137,17 @@ code {
 .digest-infobox.none { color: var(--muted); }
 .digest-extract { font-size: 13.5px; color: #404244; margin: 8px 0 0; }
 .digest-wd { font-size: 12px; color: var(--muted); margin-top: 3px; font-family: var(--mono); }
+.wd-warning {
+  margin-top: 6px;
+  padding: 6px 9px;
+  border: 1px solid var(--weak);
+  border-left-width: 4px;
+  border-radius: 4px;
+  background: var(--weak-bg);
+  color: #5c3800;
+  font-size: 12.5px;
+  line-height: 1.4;
+}
 
 /* clickable template names */
 .tpl-link {

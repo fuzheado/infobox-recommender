@@ -88,7 +88,8 @@ const panel = (title, html) =>
 function wdLine(d, wd) {
   const w = wd ?? d?.wikidata;
   if (!w) return '';
-  let line = `Wikidata: ${w.qid ?? '—'} · P31 ×${w.p31} · P279 ×${w.p279}`;
+  const stmts = Number.isFinite(w.statements) ? `${w.statements} statements · ` : '';
+  let line = `Wikidata: ${w.qid ?? '—'} · ${stmts}P31 ×${w.p31} · P279 ×${w.p279}`;
   if (wd) {
     line +=
       w.classesTotal > 0
@@ -114,6 +115,21 @@ function digestHtml(d, wd) {
   const extract = d.extract
     ? `<p class="digest-extract">${esc(d.extract.length > 400 ? d.extract.slice(0, 400) + '…' : d.extract)}</p>`
     : '';
+  const w = wd ?? d.wikidata;
+  let wdWarning = '';
+  if (w && !w.qid) {
+    wdWarning =
+      `<div class="wd-warning"><strong>⚠ No Wikidata item connected</strong> — ` +
+      `this article has no wikibase_item page property. Peer discovery is using categories ` +
+      `only, and the person/genre, region-specific and template-precondition guards are ` +
+      `off — treat this report as provisional.</div>`;
+  } else if (w && w.statements === 0) {
+    wdWarning =
+      `<div class="wd-warning"><strong>⚠ Empty Wikidata item</strong> — ` +
+      `${esc(w.qid)} has zero statements. Peer discovery is using categories only ` +
+      `(no P31 siblings or same-type pointers), and the person/genre, region-specific and ` +
+      `template-precondition guards are off — treat this report as provisional.</div>`;
+  }
   return `<section class="panel digest">
     <div class="digest-head">${thumb}
       <div>
@@ -121,6 +137,7 @@ function digestHtml(d, wd) {
         ${d.shortdesc ? `<div class="digest-desc">${esc(d.shortdesc)}</div>` : ''}
         ${box}
         ${wdLine(d, wd)}
+        ${wdWarning}
       </div>
     </div>
     ${extract}
