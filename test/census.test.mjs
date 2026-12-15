@@ -11,7 +11,7 @@
 
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { primaryInfobox, isSupportingInfobox, fetchPersonFlags } from '../lib/census.js';
+import { primaryInfobox, isSupportingInfobox, fetchPeerInfo, fetchClassKinds, KIND_DENY } from '../lib/census.js';
 
 test('subsidiary box never wins when the subject box is present', () => {
   // The reported regression: {{Infobox university}} + {{Infobox university
@@ -87,22 +87,52 @@ test('empty input returns null; legacy-only pages fall back to longest', () => {
   assert.equal(primaryInfobox(['Infobox', 'Infobox3cols']), 'Infobox3cols');
 });
 
-test('fetchPersonFlags: cached per QID, one WDQS query per batch, Q5 = human', async () => {
+test('fetchPeerInfo: cached per QID, one WDQS query per batch, classes + countries', async () => {
   const writes = {};
   const queries = [];
   const api = {
-    readKeyed: (ns, key) => (ns === 'person' && key === 'Q2' ? { human: false } : null),
+    readKeyed: (ns, key) =>
+      ns === 'peerinfo' && key === 'Q2'
+        ? { classes: ['Q43229'], countries: ['Q30'] }
+        : null,
     writeKeyed: (ns, key, val) => {
       writes[`${ns}:${key}`] = val;
     },
     sparql: async (q) => {
       queries.push(q);
-      return [{ item: 'http://www.wikidata.org/entity/Q5' }];
+      return [
+        { item: 'http://www.wikidata.org/entity/Q5', class: 'http://www.wikidata.org/entity/Q5' },
+        { item: 'http://www.wikidata.org/entity/Q999', class: 'http://www.wikidata.org/entity/Q618779' },
+        { item: 'http://www.wikidata.org/entity/Q999', country: 'http://www.wikidata.org/entity/Q334' },
+      ];
     },
   };
-  const flags = await fetchPersonFlags(api, ['Q999', 'Q5', 'Q2', 'Q5']);
-  assert.deepEqual(flags, { Q2: false, Q5: true, Q999: false });
+  const info = await fetchPeerInfo(api, ['Q999', 'Q5', 'Q2', 'Q5']);
+  assert.deepEqual(info, {
+    Q2: { classes: ['Q43229'], countries: ['Q30'] },
+    Q5: { classes: ['Q5'], countries: [] },
+    Q999: { classes: ['Q618779'], countries: ['Q334'] },
+  });
   assert.equal(queries.length, 1);
-  assert.match(queries[0], /VALUES \?item \{ wd:Q5 wd:Q999 \}/); // sorted, deduped; Q2 was cached
-  assert.deepEqual(writes, { 'person:Q5': { human: true }, 'person:Q999': { human: false } });
+  assert.match(queries[0], /VALUES \?item \{ wd:Q5 wd:Q999 \}/); // sorted, deduped; Q2 cached
+  assert.match(queries[0], /wdt:P31 \?class/);
+  assert.match(queries[0], /wdt:P17 \?country/);
+  assert.deepEqual(writes['peerinfo:Q999'], { classes: ['Q618779'], countries: ['Q334'] });
+});
+
+test('fetchClassKinds: cached per class, denied ancestors only (award + list)', async () => {
+  const writes = {};
+  const api = {
+    readKeyed: (ns, key) => (ns === 'classkind' && key === 'Q30022' ? { kinds: [] } : null),
+    writeKeyed: (ns, key, val) => {
+      writes[`${ns}:${key}`] = val;
+    },
+    sparql: async () => [
+      { class: 'http://www.wikidata.org/entity/Q378427', deny: 'http://www.wikidata.org/entity/Q618779' },
+    ],
+  };
+  const kinds = await fetchClassKinds(api, ['Q378427', 'Q30022']);
+  assert.deepEqual(kinds, { Q30022: [], Q378427: ['Q618779'] });
+  assert.deepEqual(writes['classkind:Q378427'], { kinds: ['Q618779'] });
+  assert.deepEqual(Object.values(KIND_DENY).sort(), ['Q13406463', 'Q618779']);
 });

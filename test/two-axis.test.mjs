@@ -17,6 +17,7 @@ import {
   decide,
   decideTwoAxis,
   templateAdvice,
+  regionBlockedTemplates,
   COVERAGE_RECOMMEND,
   COVERAGE_NONE,
   DOMINANCE_DOMINANT,
@@ -275,4 +276,38 @@ test('the thresholds are exported for the docs and the eval narrative', () => {
   assert.equal(COVERAGE_RECOMMEND, 0.7);
   assert.equal(COVERAGE_NONE, 0.15);
   assert.equal(DOMINANCE_DOMINANT, 0.5);
+});
+
+test('region-specific template used only by foreign-country peers is skipped in advice', () => {
+  const mk = (n, primary, countries) =>
+    Array.from({ length: n }, (_, i) => ({
+      title: `${primary}-${i}`,
+      infoboxes: primary ? [primary] : [],
+      primary: primary || null,
+      tier: 1,
+      countries,
+    }));
+  const evaluated = [
+    ...mk(24, 'Infobox NRHP', ['Q30']), // all United States
+    ...mk(38, 'Infobox building', ['Q334']), // Singapore
+    ...mk(10, null, []),
+  ];
+  const s = statsOf(evaluated);
+  const census = {
+    ...s,
+    total: s.n,
+    bare: [],
+    sidebarOnly: [],
+    subCluster: {},
+    skipped: [],
+    evaluated,
+  };
+  const blocked = regionBlockedTemplates(evaluated, ['Q334']);
+  assert.deepEqual([...blocked], ['Infobox NRHP']);
+  const advice = templateAdvice(census, { skipTemplates: blocked });
+  assert.equal(advice.template, 'Infobox building');
+  assert.equal(advice.template, advice.template.replace(/NRHP/, 'building'));
+  // no subject country, or a single foreign user: nothing is blocked
+  assert.equal(regionBlockedTemplates(evaluated, []).size, 0);
+  assert.equal(regionBlockedTemplates(evaluated, ['Q334'], { minUsers: 25 }).size, 0);
 });

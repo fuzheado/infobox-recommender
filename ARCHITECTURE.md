@@ -47,10 +47,13 @@ Three peer sources, each becoming a *tier group* ranked by size, tightest first
   wikitext — direct template calls only, plus infoboxes those direct calls
   transclude ({{Infobox oxygen}} → {{Infobox element}}). Transitive phantoms
   are dropped (`lib/census.js` `templateNamesInWikitext`).
-- **Genre-aware peer filter**: peers are labelled human/non-human by Wikidata
-  P31 (Q5) — per-QID cache, one WDQS wave per census — and dropped when that
-  disagrees with the article's own person-ness; unknown P31 disables the
-  filter rather than guessing. List/index peers are also dropped by title
+- **Peer entity info + genre filters**: each peer's Wikidata P31 classes and
+  P17 countries are fetched once (per-QID cache `peerinfo`, one WDQS wave per
+  50 peers). Person-ness (P31 = Q5) must match the article's; structural
+  kinds (award Q618779, Wikimedia list article Q13406463, via `wdt:P279*`
+  ancestry cached per class) are dropped unless every P31 class of the peer is
+  structural *and* the article is not of that kind; unknown data leaves the
+  peer untouched. List/index peers are also dropped by title
   (`LIST_TITLE_EXCLUDE`).
 - **Sub-cluster split**: same-class (P31) peers vs category-only peers, so
   "event vs concept" genre differences are visible.
@@ -58,6 +61,16 @@ Three peer sources, each becoming a *tier group* ranked by size, tightest first
   possible "no infobox customary" sub-genre.
 
 ### Stage C — decision (`lib/decide.js`)
+
+**Region-specific template guard**: `regionBlockedTemplates()` excludes from
+the template advice any template whose users are all peers from countries
+other than the article's (Wikidata P17 on both sides, ≥2 known-foreign users;
+unknown-country peers don't count against a template). The coverage verdict is
+untouched. A global cohort category (`Buildings and structures completed in
+1850`) can leak US buildings into a Singapore obelisk's census; the guard
+stops {{Infobox NRHP}} becoming the advice and falls back to the family /
+plurality ({{Infobox building}}). Countries are *not* used to drop peers —
+world-city and international genres legitimately mix countries.
 
 Flat logic first:
 
@@ -395,10 +408,15 @@ is worth more in latency than that 6% suggests.
 ## Known limitations
 
 - **Noisy categories** need stronger sub-clustering; the P31-class split plus
-  bare-peer shared-category clusters are the first cut. The person/list peer
-  filters remove the clearest genre mismatches, but category-only peers can
-  still be a wrong kind (awards/buildings/series in an institution's topic
-  category) — a general entity-type compatibility filter is future work.
+  bare-peer shared-category clusters are the first cut. The person and
+  award/list filters remove the clearest genre mismatches; buildings and events
+  are deliberately NOT denied (Wikidata puts cafés/bakeries/libraries under
+  `building` and sports seasons under `event`, so a naive denylist produces
+  false positives) — a positive entity-type compatibility model is future work.
+- **Global cohort categories** (`Buildings and structures completed in 1850`)
+  still enter the pool; the region-specific template guard neutralises the
+  worst symptom (a foreign-only template being recommended) but the mixed
+  peers still dilute coverage.
 - **Huge P31 classes** (Q5 human, "noble title") are skipped — those articles
   fall back to the category signal alone.
 - **Template specificity ladder** not implemented: the engine picks the mode

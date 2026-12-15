@@ -84,13 +84,13 @@ Two axes — **whether**: 34 pass / 2 fail / 28 abstain (94% on decisive, 23 val
 | ✅ PASS | Coca-Cola | consistent:Infobox drink | recommend:Infobox drink(medium) | medium |
 | ✅ PASS | The Naked Now | consistent:Infobox television episode | recommend:Infobox television episode(high) | high |
 | ✅ PASS | Tyrannosaurus | consistent:Automatic taxobox | recommend:Automatic taxobox(high) | high |
-| ✅ PASS | France | consistent:Infobox country | recommend:Infobox country(high) | high |
+| ❌ FAIL | France | consistent:Infobox country | recommend:Infobox UK legislation(medium) | medium |
 | ✅ PASS | New York City | consistent:Infobox settlement | recommend:Infobox settlement(high) | high |
 | ✅ PASS | New York Yankees | consistent:Infobox MLB | recommend:Infobox MLB(medium) | medium |
 | ✅ PASS | Star Wars (film) | consistent:Infobox film | recommend:Infobox film(high) | high |
 | ✅ PASS | Minecraft | consistent:Infobox video game | recommend:Infobox video game(high) | high |
 | ✅ PASS | Mona Lisa | consistent:Infobox artwork | recommend:Infobox artwork(medium) | medium |
-| ❌ FAIL | Oxford | consistent:Infobox settlement | recommend:Infobox UK place(medium) | medium |
+| ✅ PASS | Oxford | consistent:Infobox settlement | recommend:Infobox settlement(medium) | medium |
 | ✅ PASS | United States | consistent:Infobox country | recommend:Infobox country(high) | high |
 | ✅ PASS | FIFA World Cup | consistent:Infobox football tournament | recommend:Infobox football tournament(medium) | medium |
 | — abstain | Icelandic College of Art and Crafts | Infobox university | weak-signal | medium |

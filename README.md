@@ -142,7 +142,11 @@ separately: **coverage** decides whether an infobox is customary (≥70% recomme
 — including, when exact names split, the *family* of box peers agree on ("most used
 {{Infobox officeholder}}, general option {{Infobox person}}"). `TWO_AXIS=0`
 restores the legacy single verdict, in which one template had to hold half of the
-boxed peers before anything was recommended.
+boxed peers before anything was recommended. Two guards keep the evidence honest:
+peers whose person-ness or structural kind (an award, a list article) disagrees
+with the article's are dropped, and a template used only by peers from other
+countries than the article's is never recommended (so an NRHP box cannot be
+suggested for a Singapore monument).
 
 The candidate pool is capped at **150 peers** — a cost bound, not a tuned
 parameter. Measured across the 88-case corpus (2026-10-05): verdicts are
@@ -180,11 +184,11 @@ selection rules, dual-runtime design, and the web service — is in
 ## Tests
 
 ```sh
-npm test          # 87 unit tests: primary-infobox selection, the template-family
+npm test          # 89 unit tests: primary-infobox selection, the template-family
                   # ladder, the two-axis decision, peer-sample ordering, the census
-                  # early stop, direct-wikitext infobox detection, person/list peer
-                  # filters, corpus labels, usage-log privacy/retention, rate
-                  # limiting, random-article picker
+                  # early stop, direct-wikitext infobox detection, person/kind peer
+                  # filtering, the region-specific template guard, corpus labels,
+                  # usage-log privacy/retention, rate limiting, random-article picker
 npm run eval       # full evaluation over the corpus (warm cache: <1s)
 npm run fixtures   # rebuild test/fixtures.json from the live backlog
 ```

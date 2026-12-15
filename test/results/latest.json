@@ -24,8 +24,8 @@
       "tagCleared": 85
     },
     "cacheFingerprint": {
-      "files": 24445,
-      "sha1": "e4156ce5ccae4725"
+      "files": 25134,
+      "sha1": "f8c7e55b58d8938f"
     }
   },
   "summary": {
@@ -3115,8 +3115,8 @@
         "template": "family"
       },
       "evidence": {
-        "total": 139,
-        "coverage": 0.07194244604316546,
+        "total": 137,
+        "coverage": 0.072992700729927,
         "dominant": {
           "template": "Automatic taxobox",
           "count": 7
@@ -3165,9 +3165,9 @@
             "dominantShare": 0
           },
           "byCategoryOnly": {
-            "n": 45,
+            "n": 43,
             "boxed": 10,
-            "coverage": 0.2222222222222222,
+            "coverage": 0.23255813953488372,
             "dominant": {
               "template": "Automatic taxobox",
               "count": 7
@@ -3222,11 +3222,11 @@
           }
         ],
         "bare": [
-          "20th century in ichnology",
-          "21st century in ichnology",
           "Alcyonidiopsis",
           "Ancorichnus",
-          "Anoigmaichnus"
+          "Anoigmaichnus",
+          "Arenicolites",
+          "Asteriacites"
         ]
       }
     },
@@ -3737,9 +3737,9 @@
         "templateAdvice": {
           "status": "dominant",
           "template": "Infobox civilian attack",
-          "share": 0.6952380952380952,
+          "share": 0.7934782608695652,
           "count": 73,
-          "boxed": 105,
+          "boxed": 92,
           "candidates": [
             {
               "template": "Infobox civilian attack",
@@ -3750,8 +3750,8 @@
               "count": 10
             },
             {
-              "template": "Infobox Holocaust event",
-              "count": 4
+              "template": "Infobox former subdivision",
+              "count": 3
             }
           ],
           "basis": "whole-pool",
@@ -4137,8 +4137,8 @@
         "template": "exact"
       },
       "evidence": {
-        "total": 107,
-        "coverage": 0.719626168224299,
+        "total": 105,
+        "coverage": 0.7238095238095238,
         "dominant": {
           "template": "Infobox U.S. legislation",
           "count": 57
@@ -4146,14 +4146,14 @@
         "peerPool": 111,
         "censusPeers": 111,
         "stoppedEarly": false,
-        "withInfobox": 77,
-        "dominanceShare": 0.7402597402597403,
+        "withInfobox": 76,
+        "dominanceShare": 0.75,
         "templateAdvice": {
           "status": "dominant",
           "template": "Infobox U.S. legislation",
-          "share": 0.7402597402597403,
+          "share": 0.75,
           "count": 57,
-          "boxed": 77,
+          "boxed": 76,
           "candidates": [
             {
               "template": "Infobox U.S. legislation",
@@ -4185,23 +4185,23 @@
         "subCluster": {
           "byClass": null,
           "byCategoryOnly": {
-            "n": 107,
-            "boxed": 77,
-            "coverage": 0.719626168224299,
+            "n": 105,
+            "boxed": 76,
+            "coverage": 0.7238095238095238,
             "dominant": {
               "template": "Infobox U.S. legislation",
               "count": 57
             },
-            "dominantShare": 0.7402597402597403
+            "dominantShare": 0.75
           }
         },
         "bareCluster": [],
         "bare": [
           "2002 California Proposition 50",
-          "2002 in the environment",
           "Cleaner Production Promotion Law",
           "Earth Summit 2002",
-          "Game and Feral Animal Control Act 2002"
+          "Game and Feral Animal Control Act 2002",
+          "Melbourne Principles"
         ]
       }
     },
@@ -4778,8 +4778,8 @@
         "template": "exact"
       },
       "evidence": {
-        "total": 71,
-        "coverage": 0.7464788732394366,
+        "total": 70,
+        "coverage": 0.7571428571428571,
         "dominant": {
           "template": "Infobox election",
           "count": 30
@@ -4792,21 +4792,21 @@
         "templateAdvice": {
           "status": "dominant",
           "template": "Infobox election",
-          "share": 0.5660377358490566,
+          "share": 0.7692307692307693,
           "count": 30,
-          "boxed": 53,
+          "boxed": 39,
           "candidates": [
             {
               "template": "Infobox election",
               "count": 30
             },
             {
-              "template": "Infobox papal conclave",
-              "count": 10
+              "template": "Infobox earthquake",
+              "count": 1
             },
             {
-              "template": "Infobox military conflict",
-              "count": 2
+              "template": "Infobox civilian attack",
+              "count": 1
             }
           ],
           "basis": "whole-pool",
@@ -4835,9 +4835,9 @@
             "dominantShare": 1
           },
           "byCategoryOnly": {
-            "n": 40,
+            "n": 39,
             "boxed": 23,
-            "coverage": 0.575,
+            "coverage": 0.5897435897435898,
             "dominant": {
               "template": "Infobox papal conclave",
               "count": 10
@@ -4847,11 +4847,11 @@
         },
         "bareCluster": [],
         "bare": [
-          "1346 in Ireland",
           "Black Death in the Holy Roman Empire",
           "Siege of Eltville",
           "Strasbourg massacre",
-          "Thuringian Counts' War"
+          "Thuringian Counts' War",
+          "May 1400 imperial election"
         ]
       }
     },
@@ -4870,8 +4870,8 @@
         "template": "exact"
       },
       "evidence": {
-        "total": 60,
-        "coverage": 0.7666666666666667,
+        "total": 57,
+        "coverage": 0.8070175438596491,
         "dominant": {
           "template": "Infobox election",
           "count": 30
@@ -4884,21 +4884,21 @@
         "templateAdvice": {
           "status": "dominant",
           "template": "Infobox election",
-          "share": 0.6521739130434783,
+          "share": 0.9090909090909091,
           "count": 30,
-          "boxed": 46,
+          "boxed": 33,
           "candidates": [
             {
               "template": "Infobox election",
               "count": 30
             },
             {
-              "template": "Infobox papal conclave",
-              "count": 10
+              "template": "Infobox militant organization",
+              "count": 1
             },
             {
-              "template": "Infobox military conflict",
-              "count": 3
+              "template": "Infobox church",
+              "count": 1
             }
           ],
           "basis": "whole-pool",
@@ -4925,9 +4925,9 @@
             "dominantShare": 1
           },
           "byCategoryOnly": {
-            "n": 29,
+            "n": 26,
             "boxed": 16,
-            "coverage": 0.5517241379310345,
+            "coverage": 0.6153846153846154,
             "dominant": {
               "template": "Infobox papal conclave",
               "count": 10
@@ -4937,11 +4937,11 @@
         },
         "bareCluster": [],
         "bare": [
-          "1400 in France",
-          "1400 in Ireland",
-          "1400 in Scotland",
           "Kastav Statute",
-          "Dohna Feud"
+          "Dohna Feud",
+          "1346 imperial election",
+          "Coronation of the Holy Roman Emperor",
+          "Declaration of Rhense"
         ]
       }
     },
@@ -4960,8 +4960,8 @@
         "template": "exact"
       },
       "evidence": {
-        "total": 31,
-        "coverage": 0.3548387096774194,
+        "total": 30,
+        "coverage": 0.36666666666666664,
         "dominant": {
           "template": "Infobox document",
           "count": 4
@@ -5008,9 +5008,9 @@
         "subCluster": {
           "byClass": null,
           "byCategoryOnly": {
-            "n": 30,
+            "n": 29,
             "boxed": 11,
-            "coverage": 0.36666666666666664,
+            "coverage": 0.3793103448275862,
             "dominant": {
               "template": "Infobox document",
               "count": 4
@@ -5198,8 +5198,8 @@
         "template": null
       },
       "evidence": {
-        "total": 142,
-        "coverage": 0.5563380281690141,
+        "total": 141,
+        "coverage": 0.5602836879432624,
         "dominant": {
           "template": "Infobox election",
           "count": 26
@@ -5256,9 +5256,9 @@
             "dominantShare": 0.4117647058823529
           },
           "byCategoryOnly": {
-            "n": 62,
+            "n": 61,
             "boxed": 45,
-            "coverage": 0.7258064516129032,
+            "coverage": 0.7377049180327869,
             "dominant": {
               "template": "Infobox election",
               "count": 26
@@ -5268,11 +5268,11 @@
         },
         "bareCluster": [],
         "bare": [
-          "1338 in Ireland",
           "Armleder persecutions",
           "Battle of Grynau",
           "Eltz Feud",
-          "Alter Hof"
+          "Alter Hof",
+          "Ettal Abbey"
         ]
       }
     },
@@ -5978,8 +5978,8 @@
         "template": null
       },
       "evidence": {
-        "total": 80,
-        "coverage": 0.7875,
+        "total": 79,
+        "coverage": 0.7974683544303798,
         "dominant": {
           "template": "Infobox mountain",
           "count": 33
@@ -6026,9 +6026,9 @@
         "subCluster": {
           "byClass": null,
           "byCategoryOnly": {
-            "n": 80,
+            "n": 79,
             "boxed": 63,
-            "coverage": 0.7875,
+            "coverage": 0.7974683544303798,
             "dominant": {
               "template": "Infobox mountain",
               "count": 33
@@ -6061,8 +6061,8 @@
         "template": null
       },
       "evidence": {
-        "total": 48,
-        "coverage": 0.75,
+        "total": 47,
+        "coverage": 0.7659574468085106,
         "dominant": {
           "template": "Infobox river",
           "count": 22
@@ -6108,9 +6108,9 @@
         "subCluster": {
           "byClass": null,
           "byCategoryOnly": {
-            "n": 48,
+            "n": 47,
             "boxed": 36,
-            "coverage": 0.75,
+            "coverage": 0.7659574468085106,
             "dominant": {
               "template": "Infobox river",
               "count": 22
@@ -6567,9 +6567,9 @@
         "labelSource": "canonical-validate (user-proposed ground truth)"
       },
       "verdict": "recommend",
-      "template": "Infobox country",
-      "confidence": "high",
-      "outcome": "pass",
+      "template": "Infobox UK legislation",
+      "confidence": "medium",
+      "outcome": "fail",
       "axes": {
         "whether": "validate",
         "template": null
@@ -6588,27 +6588,23 @@
         "dominanceShare": 0.9724137931034482,
         "templateAdvice": {
           "status": "dominant",
-          "template": "Infobox country",
-          "share": 0.9724137931034482,
-          "count": 141,
-          "boxed": 145,
+          "template": "Infobox UK legislation",
+          "share": 0.5,
+          "count": 1,
+          "boxed": 2,
           "candidates": [
             {
-              "template": "Infobox country",
-              "count": 141
-            },
-            {
-              "template": "Infobox political division",
-              "count": 2
-            },
-            {
               "template": "Infobox UK legislation",
+              "count": 1
+            },
+            {
+              "template": "Infobox fictional location",
               "count": 1
             }
           ],
           "basis": "whole-pool",
           "tier": null,
-          "base": null
+          "base": "Infobox U.S. legislation"
         },
         "distribution": {
           "Infobox country": 141,
@@ -6667,21 +6663,21 @@
         "templateAdvice": {
           "status": "dominant",
           "template": "Infobox settlement",
-          "share": 0.7304964539007093,
+          "share": 0.9196428571428571,
           "count": 103,
-          "boxed": 141,
+          "boxed": 112,
           "candidates": [
             {
               "template": "Infobox settlement",
               "count": 103
             },
             {
-              "template": "Infobox Russian inhabited locality",
-              "count": 13
+              "template": "Infobox French commune",
+              "count": 1
             },
             {
-              "template": "Infobox Chinese",
-              "count": 4
+              "template": "Infobox country",
+              "count": 1
             }
           ],
           "basis": "whole-pool",
@@ -7041,9 +7037,9 @@
         "labelSource": "canonical-validate (user-proposed ground truth)"
       },
       "verdict": "recommend",
-      "template": "Infobox UK place",
+      "template": "Infobox settlement",
       "confidence": "medium",
-      "outcome": "fail",
+      "outcome": "pass",
       "axes": {
         "whether": "validate",
         "template": null
@@ -7061,29 +7057,28 @@
         "withInfobox": 145,
         "dominanceShare": 0.3103448275862069,
         "templateAdvice": {
-          "status": "split",
-          "template": "Infobox UK place",
-          "share": 0.6274509803921569,
-          "count": 32,
-          "boxed": 51,
+          "status": "dominant",
+          "template": "Infobox settlement",
+          "share": 0.5232558139534884,
+          "count": 45,
+          "boxed": 86,
           "candidates": [
             {
               "template": "Infobox settlement",
               "count": 45
             },
             {
-              "template": "Infobox German place",
-              "count": 43
-            },
-            {
               "template": "Infobox UK place",
               "count": 34
+            },
+            {
+              "template": "Infobox UK legislation",
+              "count": 2
             }
           ],
-          "basis": "tightest-tier",
-          "tier": 6,
-          "poolShare": 0.3103448275862069,
-          "poolTemplate": "Infobox settlement"
+          "basis": "whole-pool",
+          "tier": null,
+          "base": null
         },
         "distribution": {
           "Infobox settlement": 45,
@@ -7156,21 +7151,21 @@
         "templateAdvice": {
           "status": "dominant",
           "template": "Infobox country",
-          "share": 0.9577464788732394,
+          "share": 0.9855072463768116,
           "count": 136,
-          "boxed": 142,
+          "boxed": 138,
           "candidates": [
             {
               "template": "Infobox country",
               "count": 136
             },
             {
-              "template": "Infobox UK legislation",
-              "count": 2
+              "template": "Infobox settlement",
+              "count": 1
             },
             {
-              "template": "Infobox political division",
-              "count": 2
+              "template": "Infobox cabinet members",
+              "count": 1
             }
           ],
           "basis": "whole-pool",

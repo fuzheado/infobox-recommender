@@ -244,6 +244,7 @@ function skippedNote(ev) {
   if (!sk.length) return '';
   const LABELS = {
     'person-mismatch': 'genre mismatch (people)',
+    'kind-mismatch': 'structural mismatch (awards/lists)',
     list: 'list/index pages',
     shortdesc: 'list/index shortdesc',
     redirect: 'redirects',
