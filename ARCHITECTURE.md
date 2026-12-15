@@ -72,6 +72,20 @@ stops {{Infobox NRHP}} becoming the advice and falls back to the family /
 plurality ({{Infobox building}}). Countries are *not* used to drop peers —
 world-city and international genres legitimately mix countries.
 
+**Template precondition guard**: `fetchTemplatePreconditions()` detects
+templates tied to a Wikidata statement. A `(property, value)` pair held by
+≥70% of the template's peer users and ≤20% of other boxed peers is treated as
+a precondition — restricted to `P1435` (heritage designation), the generic
+statement for official heritage listings (NRHP, UK listed buildings,
+monuments historiques, …). {{Infobox NRHP}}'s users share
+`P1435 = Q19558910` (NRHP listed place); a subject without that designation
+(for example `Ruby Lee Mill Site`) can no longer be advised to use it, and the
+advice falls through to the next candidate. P31/P17/external IDs are
+deliberately not preconditions: they are subclass-flexible, routinely
+incomplete, or content fields, and false-blocked {{Infobox settlement}},
+{{Infobox street}} and {{Infobox organization}} in measurements. Cached per
+template (`templatepre4`), so each template is characterised once.
+
 Flat logic first:
 
 - **recommend** when coverage ≥ 50% **and** a dominant template holds ≥ 50%

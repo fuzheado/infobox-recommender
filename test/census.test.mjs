@@ -11,7 +11,7 @@
 
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { primaryInfobox, isSupportingInfobox, fetchPeerInfo, fetchClassKinds, KIND_DENY } from '../lib/census.js';
+import { primaryInfobox, isSupportingInfobox, fetchPeerInfo, fetchClassKinds, fetchTemplatePreconditions, KIND_DENY } from '../lib/census.js';
 
 test('subsidiary box never wins when the subject box is present', () => {
   // The reported regression: {{Infobox university}} + {{Infobox university
@@ -135,4 +135,33 @@ test('fetchClassKinds: cached per class, denied ancestors only (award + list)', 
   assert.deepEqual(kinds, { Q30022: [], Q378427: ['Q618779'] });
   assert.deepEqual(writes['classkind:Q378427'], { kinds: ['Q618779'] });
   assert.deepEqual(Object.values(KIND_DENY).sort(), ['Q13406463', 'Q618779']);
+});
+
+test('fetchTemplatePreconditions: shared designation value, rare among other peers', async () => {
+  const writes = {};
+  let call = 0;
+  const api = {
+    readKeyed: () => null,
+    writeKeyed: (ns, key, val) => {
+      writes[`${ns}:${key}`] = val;
+    },
+    sparql: async (q) => {
+      call += 1;
+      if (q.includes('FILTER(isIRI(?value))')) {
+        return [
+          { prop: 'http://www.wikidata.org/prop/direct/P1435', value: 'http://www.wikidata.org/entity/Q19558910', n: '4' },
+          { prop: 'http://www.wikidata.org/prop/direct/P31', value: 'http://www.wikidata.org/entity/Q41176', n: '4' },
+        ];
+      }
+      return [{ prop: 'http://www.wikidata.org/prop/direct/P31', value: 'http://www.wikidata.org/entity/Q41176', n: '9' }];
+    },
+  };
+  const evaluated = [
+    ...Array.from({ length: 4 }, (_, i) => ({ title: `u${i}`, qid: `Q10${i}`, primary: 'Infobox NRHP' })),
+    ...Array.from({ length: 10 }, (_, i) => ({ title: `o${i}`, qid: `Q20${i}`, primary: 'Infobox building' })),
+  ];
+  const cond = await fetchTemplatePreconditions(api, evaluated, 'Infobox NRHP');
+  assert.deepEqual(cond, ['P1435=Q19558910']);
+  assert.deepEqual(writes['templatepre4:Infobox NRHP'], { conditions: ['P1435=Q19558910'] });
+  assert.equal(call, 2);
 });
