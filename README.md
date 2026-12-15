@@ -193,6 +193,9 @@ npm test          # 92 unit tests: primary-infobox selection, the template-famil
                   # precondition guards, corpus labels, usage-log privacy/retention,
                   # rate limiting, random-article picker
 npm run eval       # full evaluation over the corpus (warm cache: <1s)
+npm run golden     # golden regression cases (test/golden-cases.json) — the reported
+                   # issues pinned: phantom box, person/award peers, region-specific
+                   # + precondition template guards, temporal-cohort categories
 npm run fixtures   # rebuild test/fixtures.json from the live backlog
 ```
 

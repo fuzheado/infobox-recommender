@@ -1,0 +1,39 @@
+{
+  "about": "Golden regression cases from reported issues. Run with `npm run golden` (uses the disk cache; fetches politely on a cold cache). These are behavioural assertions — verdict, advised template, and absence of the wrong templates — not a labelled accuracy corpus (that is test/fixtures.json + `npm run eval`).",
+  "cases": [
+    {
+      "title": "American Archive of Public Broadcasting",
+      "why": "{{External media}} is a {{Infobox}} wrapper (phantom existing box), and topic categories brought people + awards into an archive's peer pool",
+      "verdict": "weak-signal",
+      "template": "Infobox organization",
+      "existingInfobox": null,
+      "absentFromDistribution": ["Infobox person"],
+      "skippedIncludes": ["person-mismatch", "kind-mismatch"]
+    },
+    {
+      "title": "Dalhousie Obelisk",
+      "why": "Singapore subject got Infobox NRHP from US peers leaked by the global 'Buildings and structures completed in 1850' category (region-specific template guard)",
+      "verdict": "recommend",
+      "template": "Infobox building"
+    },
+    {
+      "title": "Ruby Lee Mill Site",
+      "why": "not NRHP-listed, but NRHP-listed peers in the pool made Infobox NRHP the best candidate (template precondition guard via P1435 heritage designation)",
+      "verdict": "weak-signal",
+      "template": "Infobox mountain"
+    },
+    {
+      "title": "Love Is Love (concert)",
+      "why": "June 2025 in the United States (Supreme Court decisions) and 2025 in LGBTQ history (legislation) polluted the histogram; temporal-cohort categories must not be selected while genre categories exist",
+      "verdict": "recommend",
+      "template": "Infobox recurring event",
+      "absentFromDistribution": ["Infobox US Supreme Court case", "Infobox legislation"]
+    },
+    {
+      "title": "Golden Bull of 1356",
+      "why": "era-genre categories (1350s in law / 1356 in Europe) must NOT be filtered as temporal cohorts — guarded against over-broad temporal exclusion",
+      "verdict": "weak-signal",
+      "template": "Infobox document"
+    }
+  ]
+}
